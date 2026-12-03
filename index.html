@@ -23,10 +23,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400;1,500&family=Archivo:wdth,wght@100..125,400..800&display=swap">
-    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="style.css?v=5">
 
     <script src="config.js?v=3" defer></script>
-    <script src="textos.js?v=4" defer></script>
+    <script src="textos.js?v=5" defer></script>
     <script src="script.js?v=3" defer></script>
 </head>
 
@@ -109,12 +109,11 @@
                             data-quien="AK, VC">
                             <span data-t="accion.datos">Descargar los datos</span>
                         </a>
-                        <a class="boton" href="https://github.com/alexkblv/qom-mt" data-evento="open_code">
-                            <span data-t="accion.codigo">Código</span>
+                        <a class="boton" href="https://github.com/alexkblv/qom-mt" target="_blank" rel="noopener" data-evento="open_code">
+                            <span data-t="accion.codigo">Código del traductor</span>
                         </a>
-                        <a class="boton" href="https://aclanthology.org/2026.americasnlp-6.17/"
-                            data-evento="open_paper">
-                            <span data-t="accion.articulo">Artículo</span>
+                        <a class="boton" href="#publicaciones">
+                            <span data-t="accion.publicaciones">Publicaciones</span>
                         </a>
                     </div>
                     <p class="portada-nota" data-t="portada.nota-traductor">El traductor se abre en otra pestaña. La
@@ -190,8 +189,8 @@
                             comunitaria, los medios y los entornos digitales.</p>
                         <h4 data-t="lengua.enlaces">Enlaces de interés</h4>
                         <ul class="enlaces">
-                            <li><a href="https://www.youtube.com/@vocestobas">Voces tobas (YouTube)</a></li>
-                            <li><a href="https://www.qom-toba.com.ar/home.html">Comunidad Qom Derqui</a></li>
+                            <li><a href="https://www.youtube.com/@vocestobas" target="_blank" rel="noopener">Voces tobas (YouTube)</a></li>
+                            <li><a href="https://www.qom-toba.com.ar/home.html" target="_blank" rel="noopener">Comunidad Qom Derqui</a></li>
                             <li>
                                 <span class="pendiente pendiente-en-linea"
                                     data-pendiente="La lengua qom: ¿agregar más enlaces de interés o páginas amigas?"
@@ -211,7 +210,7 @@
                             50 kilómetros de la Ciudad de Buenos Aires, el barrio se formó a partir de los procesos
                             migratorios de familias qom provenientes de la región chaqueña, con la que hoy mantienen
                             vínculos estrechos. Desde entonces, desarrollamos <a
-                                href="https://revistascientificas.filo.uba.ar/index.php/sys/article/view/5892/5241">proyectos
+                                href="https://revistascientificas.filo.uba.ar/index.php/sys/article/view/5892/5241" target="_blank" rel="noopener">proyectos
                                 colaborativos</a> de documentación y fortalecimiento lingüístico, en los que participan
                             investigadoras, estudiantes y miembros de la comunidad.</p>
                         <p data-t="comunidad.p2">Los talleres de estudio y reflexión sobre la lengua y la cultura qom
@@ -223,14 +222,14 @@
                             arte verbal qom, y la capacitación de integrantes de la comunidad para participar en tareas
                             de investigación y enseñanza de su lengua y su cultura. (En reconocimiento a esta labor
                             colaborativa, el equipo recibió en 2003 el <a
-                                href="https://www.ssila.org/es/premio-ken-hale">Premio Ken Hale</a>, otorgado por la
+                                href="https://www.ssila.org/es/premio-ken-hale" target="_blank" rel="noopener">Premio Ken Hale</a>, otorgado por la
                             Society for the Study of the Indigenous Languages of the Americas.)</p>
                         <p data-t="comunidad.p3">Entre los resultados de este recorrido se encuentran las publicaciones
                             y los recursos elaborados en colaboración con la comunidad, incluido el libro <a
-                                href="https://chacoindigena.net/wp-content/uploads/2020/07/Lo%E2%80%99onatacpi-na-qom-Derqui-l%E2%80%99ecpi-%E2%80%93-Materiales-didacticos-del-taller-de-lengua-y-cultura-toba-en-Derqui-BsAs.pdf"><cite
+                                href="https://chacoindigena.net/wp-content/uploads/2020/07/Lo%E2%80%99onatacpi-na-qom-Derqui-l%E2%80%99ecpi-%E2%80%93-Materiales-didacticos-del-taller-de-lengua-y-cultura-toba-en-Derqui-BsAs.pdf" target="_blank" rel="noopener"><cite
                                     lang="tob">Lo’onatacpi na qom Derquil’ecpi</cite></a>, que reúne parte del trabajo
                             realizado en las primeras etapas. El trabajo también acompañó nuevas formas de expresión y
-                            transmisión cultural, como el <a href="https://www.instagram.com/eskinaqom/">rap qom</a>, a
+                            transmisión cultural, como el <a href="https://www.instagram.com/eskinaqom/" target="_blank" rel="noopener">rap qom</a>, a
                             través del vínculo con jóvenes músicos que reivindican su lengua y su cultura. Esta
                             trayectoria compartida continúa en el proyecto actual, que reconoce a las y los
                             colaboradores qom como participantes fundamentales en la producción, traducción y revisión
@@ -247,24 +246,33 @@
 
                 <article class="recurso" id="texto" aria-labelledby="texto-nombre">
                     <div class="recurso-cabeza">
-                        <p class="recurso-tipo" data-t="texto.tipo">Corpus de texto</p>
+                        <p class="recurso-tipo" data-t="texto.tipo">Corpus de texto y traductor automático</p>
                         <h3 class="recurso-nombre recurso-nombre-qom" id="texto-nombre" lang="tob">QomL’aqtaqa</h3>
                     </div>
                     <div class="recurso-cuerpo">
-                        <p data-t="texto.descripcion">Es un corpus paralelo: una colección de textos que expresan el
-                            mismo contenido en dos idiomas, qom y español. Este recurso puede utilizarse para contribuir
-                            al desarrollo de sistemas de traducción automática y otras tecnologías del lenguaje, así como
-                            a la investigación lingüística, la enseñanza y la documentación de ambas lenguas.</p>
-                        <p class="recurso-cifras" data-t="texto.cifras"><strong>33.392</strong> pares de segmentos
-                            qom–español de <strong>7</strong> fuentes, publicados en AmericasNLP 2026.</p>
+                        <p data-t="texto.descripcion">Corpus paralelo qom-español. Se trata de una colección de textos
+                            que expresan el mismo contenido en qom y en español. En su mayoría, proviene de textos
+                            paralelos preexistentes, originalmente disponibles en formato PDF. En algunos casos, los
+                            textos se paralelizaron en el marco de este trabajo. Todo el corpus está disponible en un
+                            formato utilizable computacionalmente (CSV).</p>
+                        <p class="recurso-cifras" data-t="texto.cifras"><strong>~33.000</strong> segmentos alineados
+                            (oraciones, fragmentos de oraciones y párrafos) en qom y español, provenientes de
+                            <strong>7</strong> fuentes. El proceso de recopilación y conformación del corpus fue
+                            publicado en <a href="https://aclanthology.org/2026.americasnlp-6.17/" target="_blank" rel="noopener"
+                                data-evento="open_paper">Proceedings of AmericasNLP 2026</a>.</p>
+                        <p data-t="texto.fuentes-intro">Los materiales que funcionaron como fuente para armar el corpus
+                            son:</p>
                         <ul class="fuentes" aria-label="Fuentes del corpus" data-t-attr="aria-label:texto.fuentes">
-                            <li>Arte verbal qom</li>
-                            <li>Educación Sanitaria Intercultural</li>
-                            <li>Materiales del Taller de Lengua y Cultura Toba</li>
+                            <li><a href="https://ri.conicet.gov.ar/handle/11336/186871" target="_blank" rel="noopener">Arte verbal qom</a></li>
+                            <li><a href="https://chacoindigena.net/wp-content/uploads/2023/05/Educacion-Sanitaria-Intercultural.pdf" target="_blank" rel="noopener">Educación
+                                    Sanitaria Intercultural</a></li>
+                            <li><a href="https://chacoindigena.net/wp-content/uploads/2020/07/Lo%E2%80%99onatacpi-na-qom-Derqui-l%E2%80%99ecpi-%E2%80%93-Materiales-didacticos-del-taller-de-lengua-y-cultura-toba-en-Derqui-BsAs.pdf" target="_blank" rel="noopener">Materiales
+                                    del Taller de Lengua y Cultura Toba</a></li>
                             <li>Las Aventuras de Copaic</li>
-                            <li>Declaración Universal de los Derechos Humanos</li>
+                            <li><a href="https://www.ohchr.org/es/human-rights/universal-declaration/translations/toba" target="_blank" rel="noopener">Declaración
+                                    Universal de los Derechos Humanos</a></li>
                             <li>El Principito</li>
-                            <li>La Biblia</li>
+                            <li><a href="https://www.bible.com/versions/574" target="_blank" rel="noopener">La Biblia</a></li>
                         </ul>
                         <ul class="enlaces">
                             <li>
@@ -273,11 +281,11 @@
                                     data-quien="AK, VC"><span data-t="texto.datos">Datos en Zenodo</span>
                                     <span class="pendiente-etiqueta">pendiente</span></span>
                             </li>
-                            <li><a href="https://aclanthology.org/2026.americasnlp-6.17/"
+                            <li><a href="https://aclanthology.org/2026.americasnlp-6.17/" target="_blank" rel="noopener"
                                     data-evento="open_paper"><span data-t="texto.articulo">Artículo en ACL
                                         Anthology</span></a></li>
-                            <li><a href="https://github.com/alexkblv/qom-mt" data-evento="open_code"><span
-                                        data-t="texto.codigo">Código en GitHub</span></a></li>
+                            <li><a href="https://github.com/alexkblv/qom-mt" target="_blank" rel="noopener" data-evento="open_code"><span
+                                        data-t="texto.codigo">Código del traductor en GitHub</span></a></li>
                         </ul>
                     </div>
                 </article>
@@ -306,25 +314,6 @@
                     </div>
                 </article>
 
-                <div class="mas-recursos">
-                    <div class="mas-recurso">
-                        <h3 data-t="codigo.titulo">Código</h3>
-                        <p data-t="codigo.texto">El código para construir el corpus, entrenar los modelos y evaluarlos
-                            es abierto.</p>
-                        <a class="enlace-flecha" href="https://github.com/alexkblv/qom-mt" data-evento="open_code">
-                            github.com/alexkblv/qom-mt
-                        </a>
-                    </div>
-                    <div class="mas-recurso">
-                        <h3 data-t="modelos.titulo">Modelos de traducción</h3>
-                        <p data-t="modelos.texto">Los modelos están en Hugging Face y por ahora son privados. El traductor
-                            en línea los usa, así que cualquiera puede probarlos ahí sin acceder a los modelos.</p>
-                        <span class="pendiente pendiente-en-linea"
-                            data-pendiente="Modelos: ¿se publican en Hugging Face? Si sí, poner el enlace" data-cuando="luego"
-                            data-quien="VC, AK">Hugging Face <span class="pendiente-etiqueta">pendiente</span></span>
-                    </div>
-                </div>
-
                 <div class="publicaciones" id="publicaciones">
                     <h3 data-t="publicaciones.titulo">Publicaciones</h3>
                     <ol class="referencias">
@@ -337,7 +326,7 @@
                                 Computational Linguistics.
                             </p>
                             <p class="referencia-enlaces">
-                                <a href="https://aclanthology.org/2026.americasnlp-6.17/" data-evento="open_paper"><span
+                                <a href="https://aclanthology.org/2026.americasnlp-6.17/" target="_blank" rel="noopener" data-evento="open_paper"><span
                                         data-t="publicaciones.ver">Ver el artículo</span></a>
                             </p>
                         </li>
@@ -351,6 +340,17 @@
                             </div>
                         </li>
                     </ol>
+                </div>
+
+                <div class="mas-recursos">
+                    <div class="mas-recurso">
+                        <h3 data-t="modelos.titulo">Modelos de traducción</h3>
+                        <p data-t="modelos.texto">Los modelos están en Hugging Face y por ahora son privados. El traductor
+                            en línea los usa, así que cualquiera puede probarlos ahí sin acceder a los modelos.</p>
+                        <span class="pendiente pendiente-en-linea"
+                            data-pendiente="Modelos: ¿se publican en Hugging Face? Si sí, poner el enlace" data-cuando="luego"
+                            data-quien="VC, AK">Hugging Face <span class="pendiente-etiqueta">pendiente</span></span>
+                    </div>
                 </div>
             </div>
         </section>
@@ -380,6 +380,8 @@
                             ocurrir la primera vez que se cambia la dirección de traducción. Una vez iniciado el
                             servicio, las traducciones siguientes demoran solo unos segundos.</li>
                     </ul>
+                    <a class="enlace-flecha traductor-codigo" href="https://github.com/alexkblv/qom-mt" target="_blank" rel="noopener"
+                        data-evento="open_code"><span data-t="traductor.codigo">Código del traductor en GitHub</span></a>
                 </div>
 
                 <div class="ejemplos">
@@ -598,10 +600,15 @@
                 <div class="citar-texto">
                     <h2 id="citar-titulo" data-t="citar.titulo">Cómo citar</h2>
                     <p data-t="citar.texto">Si usás estos recursos en tu trabajo, citá el artículo.</p>
+                    <p class="cita-texto">Cotik, V., Korablev, A., Cúneo, P. y Laciana, P. (2026). <span
+                            lang="tob">QomL’aqtaqa</span>: A Qom–Spanish Parallel Corpus for Natural Language Processing
+                        with Machine Translation Evaluation. <span data-t="publicaciones.en">En</span> <i>Proceedings of
+                            the Sixth Workshop on NLP for Indigenous Languages of the Americas (AmericasNLP)</i>,
+                        186–202. Association for Computational Linguistics.</p>
                     <dl class="dois">
                         <div>
                             <dt data-t="citar.doi-articulo">DOI del artículo</dt>
-                            <dd><a href="https://doi.org/10.18653/v1/2026.americasnlp-6.17">10.18653/v1/2026.americasnlp-6.17</a></dd>
+                            <dd><a href="https://doi.org/10.18653/v1/2026.americasnlp-6.17" target="_blank" rel="noopener">10.18653/v1/2026.americasnlp-6.17</a></dd>
                         </div>
                         <div>
                             <dt data-t="citar.doi-datos">DOI de los datos</dt>

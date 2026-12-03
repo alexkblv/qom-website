@@ -38,8 +38,8 @@ window.TEXTOS = {
         qom: ""
     },
     "accion.datos": { en: "Download the data", qom: "" },
-    "accion.codigo": { en: "Code", qom: "" },
-    "accion.articulo": { en: "Paper", qom: "" },
+    "accion.codigo": { en: "Translator code", qom: "" },
+    "accion.publicaciones": { en: "Publications", qom: "" },
 
     "proyecto.titulo": { en: "The project", qom: "" },
     "proyecto.texto": {
@@ -75,19 +75,20 @@ window.TEXTOS = {
     "lengua.mas-enlaces": { en: "More links", qom: "" },
 
     "recursos.titulo": { en: "Resources", qom: "" },
-    "texto.tipo": { en: "Text corpus", qom: "" },
+    "texto.tipo": { en: "Text corpus and machine translator", qom: "" },
     "texto.descripcion": {
-        en: "A parallel corpus: a collection of texts that express the same content in two languages, Qom and Spanish. It can help build machine translation systems and other language technologies, and it can support linguistic research, teaching and the documentation of both languages.",
+        en: "A Qom–Spanish parallel corpus: a collection of texts that express the same content in Qom and in Spanish. Most of it comes from existing parallel texts that were originally available as PDFs. Some texts were aligned as part of this work. The whole corpus is available in a machine-readable format (CSV).",
         qom: ""
     },
     "texto.cifras": {
-        en: "<strong>33,392</strong> Qom–Spanish segment pairs from <strong>7</strong> sources, published at AmericasNLP 2026.",
+        en: "<strong>~33,000</strong> aligned segments (sentences, sentence fragments and paragraphs) in Qom and Spanish, from <strong>7</strong> sources. How the corpus was collected and built was published in the <a href=\"https://aclanthology.org/2026.americasnlp-6.17/\" data-evento=\"open_paper\" target=\"_blank\" rel=\"noopener\">Proceedings of AmericasNLP 2026</a>.",
         qom: ""
     },
+    "texto.fuentes-intro": { en: "The materials the corpus was built from are:", qom: "" },
     "texto.fuentes": { en: "Corpus sources", qom: "" },
     "texto.datos": { en: "Data on Zenodo", qom: "" },
     "texto.articulo": { en: "Paper on the ACL Anthology", qom: "" },
-    "texto.codigo": { en: "Code on GitHub", qom: "" },
+    "texto.codigo": { en: "Translator code on GitHub", qom: "" },
 
     "voz.tipo": { en: "Speech corpus", qom: "" },
     "voz.estado": { en: "In preparation", qom: "" },
@@ -96,8 +97,6 @@ window.TEXTOS = {
         qom: ""
     },
 
-    "codigo.titulo": { en: "Code", qom: "" },
-    "codigo.texto": { en: "The code that builds the corpus, trains the models and evaluates them is open source.", qom: "" },
     "modelos.titulo": { en: "Translation models", qom: "" },
     "modelos.texto": { en: "The models are on Hugging Face and are private for now. The online translator uses them, so anyone can try them there without access to the models.", qom: "" },
 
@@ -111,6 +110,7 @@ window.TEXTOS = {
         qom: ""
     },
     "traductor.boton": { en: "Open the translator", qom: "" },
+    "traductor.codigo": { en: "Translator code on GitHub", qom: "" },
     "traductor.aviso-direcciones": { en: "It works in both directions: Qom to Spanish and Spanish to Qom.", qom: "" },
     "traductor.aviso-prueba": {
         en: "This translation is automatic and experimental. It may contain errors and should not be taken as a reference translation.",
