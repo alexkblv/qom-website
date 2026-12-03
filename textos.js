@@ -33,6 +33,10 @@ window.TEXTOS = {
     "portada.titulo": { en: "The Qom language in the digital world", qom: "" },
     "portada.bajada": { en: "Resources and tools for working with text and speech", qom: "" },
     "accion.traductor": { en: "Try the translator", qom: "" },
+    "portada.nota-traductor": {
+        en: "The translator opens in a new tab. The first time it can take a minute or two to load.",
+        qom: ""
+    },
     "accion.datos": { en: "Download the data", qom: "" },
     "accion.codigo": { en: "Code", qom: "" },
     "accion.articulo": { en: "Paper", qom: "" },
@@ -95,7 +99,7 @@ window.TEXTOS = {
     "codigo.titulo": { en: "Code", qom: "" },
     "codigo.texto": { en: "The code that builds the corpus, trains the models and evaluates them is open source.", qom: "" },
     "modelos.titulo": { en: "Translation models", qom: "" },
-    "modelos.texto": { en: "The models are on Hugging Face and are private for now. You can try them with the online translator.", qom: "" },
+    "modelos.texto": { en: "The models are on Hugging Face and are private for now. The online translator uses them, so anyone can try them there without access to the models.", qom: "" },
 
     "publicaciones.titulo": { en: "Publications", qom: "" },
     "publicaciones.en": { en: "In", qom: "" },
@@ -107,9 +111,13 @@ window.TEXTOS = {
         qom: ""
     },
     "traductor.boton": { en: "Open the translator", qom: "" },
-    "traductor.aviso-prueba": { en: "This is a test version: translations may contain errors.", qom: "" },
+    "traductor.aviso-direcciones": { en: "It works in both directions: Qom to Spanish and Spanish to Qom.", qom: "" },
+    "traductor.aviso-prueba": {
+        en: "This translation is automatic and experimental. It may contain errors and should not be taken as a reference translation.",
+        qom: ""
+    },
     "traductor.aviso-espera": {
-        en: "If nobody has used it for a while, the first translation can take a minute or two. After that it takes a few seconds.",
+        en: "The server shuts down automatically when it is not in use, so the first translation can take one to two minutes. This can also happen the first time you switch the translation direction. Once the service is running, later translations take only a few seconds.",
         qom: ""
     },
     "ejemplos.titulo": { en: "Examples", qom: "" },

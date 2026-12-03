@@ -23,10 +23,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400;1,500&family=Archivo:wdth,wght@100..125,400..800&display=swap">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 
     <script src="config.js?v=3" defer></script>
-    <script src="textos.js?v=3" defer></script>
+    <script src="textos.js?v=4" defer></script>
     <script src="script.js?v=3" defer></script>
 </head>
 
@@ -95,7 +95,7 @@
 
                     <div class="acciones">
                         <a class="boton boton-principal"
-                            href="https://qom-translator-810093536873.us-central1.run.app"
+                            href="https://qom-translator-810093536873.us-central1.run.app" target="_blank" rel="noopener"
                             data-evento="open_translator">
                             <span data-t="accion.traductor">Probar el traductor</span>
                             <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -117,6 +117,8 @@
                             <span data-t="accion.articulo">Artículo</span>
                         </a>
                     </div>
+                    <p class="portada-nota" data-t="portada.nota-traductor">El traductor se abre en otra pestaña. La
+                        primera vez puede tardar uno o dos minutos en cargar.</p>
                 </div>
 
                 <svg class="motivo" viewBox="0 0 640 760" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"
@@ -315,8 +317,8 @@
                     </div>
                     <div class="mas-recurso">
                         <h3 data-t="modelos.titulo">Modelos de traducción</h3>
-                        <p data-t="modelos.texto">Los modelos están en Hugging Face y por ahora son privados. Se pueden
-                            probar con el traductor en línea.</p>
+                        <p data-t="modelos.texto">Los modelos están en Hugging Face y por ahora son privados. El traductor
+                            en línea los usa, así que cualquiera puede probarlos ahí sin acceder a los modelos.</p>
                         <span class="pendiente pendiente-en-linea"
                             data-pendiente="Modelos: ¿se publican en Hugging Face? Si sí, poner el enlace" data-cuando="luego"
                             data-quien="VC, AK">Hugging Face <span class="pendiente-etiqueta">pendiente</span></span>
@@ -361,7 +363,7 @@
                     <p class="traductor-bajada" data-t="traductor.texto">Probá nuestra herramienta interactiva y
                         descubrí cómo la tecnología traduce textos de forma automática entre el qom y el español
                         utilizando los modelos de este proyecto.</p>
-                    <a class="boton boton-amarillo" href="https://qom-translator-810093536873.us-central1.run.app"
+                    <a class="boton boton-amarillo" href="https://qom-translator-810093536873.us-central1.run.app" target="_blank" rel="noopener"
                         data-evento="open_translator">
                         <span data-t="traductor.boton">Abrir el traductor</span>
                         <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
@@ -369,10 +371,14 @@
                         </svg>
                     </a>
                     <ul class="traductor-avisos">
-                        <li data-t="traductor.aviso-prueba">Es una versión de prueba: las traducciones pueden tener
-                            errores.</li>
-                        <li data-t="traductor.aviso-espera">Si nadie lo usó en un rato, la primera traducción puede
-                            tardar uno o dos minutos. Después tarda unos segundos.</li>
+                        <li data-t="traductor.aviso-direcciones">Funciona en las dos direcciones: de qom a español y de
+                            español a qom.</li>
+                        <li data-t="traductor.aviso-prueba">Esta traducción es automática y experimental. Puede
+                            contener errores y no debe considerarse una traducción de referencia.</li>
+                        <li data-t="traductor.aviso-espera">El servidor se apaga automáticamente cuando no está en uso,
+                            por lo que la primera traducción puede demorar entre uno y dos minutos. Esto también puede
+                            ocurrir la primera vez que se cambia la dirección de traducción. Una vez iniciado el
+                            servicio, las traducciones siguientes demoran solo unos segundos.</li>
                     </ul>
                 </div>
 

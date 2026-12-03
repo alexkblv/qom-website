@@ -636,6 +636,13 @@ body [lang="tob"]:not(button) {
     margin-top: 2.25rem;
 }
 
+.portada-nota {
+    margin-top: 0.9rem;
+    font-size: var(--t-sm);
+    color: var(--tinta-2);
+    max-width: 46ch;
+}
+
 .motivo {
     position: absolute;
     top: 0;
