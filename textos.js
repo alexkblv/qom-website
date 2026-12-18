@@ -181,7 +181,6 @@ window.TEXTOS = {
     "citar.copiar": { en: "Copy", qom: "" },
     "citar.otras": { en: "Other publications", qom: "" },
     "citar.poster": { en: "Poster presented at the <i>Second South American Natural Language Processing School</i>", qom: "" },
-    "citar.copiar-bibtex": { en: "Copy BibTeX", qom: "" },
 
     "agradecimientos.titulo": { en: "Acknowledgements", qom: "" },
     "agradecimientos.trabajo": {

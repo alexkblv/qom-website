@@ -157,8 +157,26 @@
     }
 
     /* ------------------------------------------------------------------
-       Copiar la cita en BibTeX.
+       Citas en BibTeX: cada bloque se abre y se cierra con su barra, y el
+       botón «Copiar» copia el texto aunque el bloque esté cerrado.
        ------------------------------------------------------------------ */
+
+    function mostrarBibtex(bloque, abrir) {
+        var boton = bloque.querySelector(".bibtex-abrir");
+        var codigo = document.getElementById(boton.getAttribute("aria-controls"));
+        codigo.hidden = !abrir;
+        boton.setAttribute("aria-expanded", String(abrir));
+        bloque.classList.toggle("abierto", abrir);
+    }
+
+    function iniciarBibtex() {
+        document.querySelectorAll(".bibtex-abrir").forEach(function (boton) {
+            var bloque = boton.closest(".bibtex");
+            boton.addEventListener("click", function () {
+                mostrarBibtex(bloque, !bloque.classList.contains("abierto"));
+            });
+        });
+    }
 
     function seleccionar(el) {
         var rango = document.createRange();
@@ -168,38 +186,61 @@
         seleccion.addRange(rango);
     }
 
+    // Copia con un área de texto oculta. Funciona dentro del mismo clic en
+    // todos los navegadores, también donde el portapapeles moderno está
+    // bloqueado (por ejemplo, en Safari después de una espera o en un iframe).
+    function copiarConArea(texto) {
+        var area = document.createElement("textarea");
+        area.value = texto;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.top = "0";
+        area.style.left = "0";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        area.setSelectionRange(0, texto.length);
+        var copiado = false;
+        try { copiado = document.execCommand("copy"); } catch (e) { copiado = false; }
+        document.body.removeChild(area);
+        return copiado;
+    }
+
     function iniciarCopiar() {
         document.querySelectorAll("[data-copiar]").forEach(function (boton) {
             var fuente = document.getElementById(boton.getAttribute("data-copiar"));
-            var aviso = boton.closest(".bibtex, .cita-otra").querySelector(".copiado");
+            var bloque = boton.closest(".bibtex");
+            var aviso = bloque && bloque.querySelector(".copiado");
             var temporizador;
-            if (!fuente) return;
+            if (!fuente || !aviso) return;
+
+            function avisar(copiado) {
+                aviso.textContent = mensaje(copiado ? "dinamico.copiado" : "dinamico.copiar-error");
+                boton.classList.toggle("hecho", copiado);
+                clearTimeout(temporizador);
+                temporizador = setTimeout(function () {
+                    aviso.textContent = "";
+                    boton.classList.remove("hecho");
+                }, copiado ? 2500 : 8000);
+            }
+
+            function fallar() {
+                // Se abre el bloque con el texto seleccionado para copiarlo a mano.
+                mostrarBibtex(bloque, true);
+                seleccionar(fuente);
+                avisar(false);
+            }
 
             boton.addEventListener("click", function () {
                 var texto = fuente.textContent;
-                var intento = navigator.clipboard && window.isSecureContext
-                    ? navigator.clipboard.writeText(texto)
-                    : Promise.reject(new Error("sin portapapeles"));
-
-                intento.then(function () {
-                    aviso.textContent = mensaje("dinamico.copiado");
-                }).catch(function () {
-                    // Un BibTeX oculto se muestra para poder seleccionarlo, y se vuelve a
-                    // ocultar si se copió. Si no, queda a la vista y seleccionado.
-                    var oculto = fuente.hidden;
-                    fuente.hidden = false;
-                    seleccionar(fuente);
-                    var copiado = false;
-                    try { copiado = document.execCommand("copy"); } catch (e) { copiado = false; }
-                    if (copiado && oculto) {
-                        fuente.hidden = true;
-                        window.getSelection().removeAllRanges();
-                    }
-                    aviso.textContent = mensaje(copiado ? "dinamico.copiado" : "dinamico.copiar-error");
-                }).then(function () {
-                    clearTimeout(temporizador);
-                    temporizador = setTimeout(function () { aviso.textContent = ""; }, 5000);
-                });
+                if (copiarConArea(texto)) {
+                    boton.focus();
+                    avisar(true);
+                } else if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(texto).then(function () { avisar(true); }, fallar);
+                } else {
+                    fallar();
+                }
             });
         });
     }
@@ -424,6 +465,7 @@
         iniciarSelectorIdioma();
         iniciarMenu();
         iniciarCorreos();
+        iniciarBibtex();
         iniciarCopiar();
         iniciarEventos();
         aplicarIdioma(idiomaInicial());

@@ -1269,10 +1269,48 @@ body [lang="tob"]:not(button) {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0.6rem 0.75rem 0.6rem 1.25rem;
-    border-bottom: 1px solid oklch(0.4 0.06 258);
+    gap: 0.75rem;
+    padding: 0.6rem 0.75rem 0.6rem 0;
+    border-bottom: 1px solid transparent;
     font-size: var(--t-sm);
     font-weight: 600;
+}
+
+.bibtex.abierto .bibtex-barra {
+    border-bottom-color: oklch(0.4 0.06 258);
+}
+
+.bibtex-abrir {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 2.5rem;
+    padding: 0 0 0 1.25rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+.bibtex-abrir:hover {
+    color: var(--amarillo);
+}
+
+.bibtex-flecha {
+    width: 0.8em;
+    height: 0.8em;
+    flex: none;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5l7 7-7 7' fill='none' stroke='black' stroke-width='3'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5l7 7-7 7' fill='none' stroke='black' stroke-width='3'/%3E%3C/svg%3E") center / contain no-repeat;
+    transition: transform 0.2s var(--salida);
+}
+
+.bibtex.abierto .bibtex-flecha {
+    transform: rotate(90deg);
 }
 
 .copiar {
@@ -1288,6 +1326,12 @@ body [lang="tob"]:not(button) {
 
 .copiar:hover {
     background: var(--sobre-azul);
+    color: var(--azul-hondo);
+}
+
+.copiar.hecho {
+    border-color: var(--amarillo);
+    background: var(--amarillo);
     color: var(--azul-hondo);
 }
 
@@ -1308,6 +1352,7 @@ body [lang="tob"]:not(button) {
 }
 
 .copiado:not(:empty) {
+    padding-top: 0.25rem;
     padding-bottom: 1rem;
 }
 
@@ -1337,31 +1382,9 @@ body [lang="tob"]:not(button) {
 }
 
 .cita-acciones {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem 1.5rem;
-    margin-top: 0.75rem;
+    margin-block: 0.4rem 0.75rem;
     font-size: var(--t-sm);
-}
-
-.cita-acciones .copiado {
-    padding: 0;
-    color: var(--verde-texto);
     font-weight: 600;
-}
-
-.bibtex-oculto {
-    margin-top: 0.75rem;
-    padding: 1rem 1.25rem;
-    border-radius: 4px;
-    background: var(--azul-hondo);
-    color: var(--sobre-azul);
-    font-family: var(--mono);
-    font-size: 0.8rem;
-    line-height: 1.55;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
 }
 
 /* ---------- Agradecimientos ---------- */
