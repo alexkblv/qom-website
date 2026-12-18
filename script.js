@@ -157,12 +157,14 @@
     }
 
     /* ------------------------------------------------------------------
-       Citas en BibTeX: cada bloque se abre y se cierra con su barra, y el
-       botón «Copiar» copia el texto aunque el bloque esté cerrado.
+       Citas en BibTeX: el bloque del artículo principal está siempre
+       abierto; los demás se abren y se cierran con su barra. El botón
+       «Copiar» copia el texto aunque el bloque esté cerrado.
        ------------------------------------------------------------------ */
 
     function mostrarBibtex(bloque, abrir) {
         var boton = bloque.querySelector(".bibtex-abrir");
+        if (!boton) return;
         var codigo = document.getElementById(boton.getAttribute("aria-controls"));
         codigo.hidden = !abrir;
         boton.setAttribute("aria-expanded", String(abrir));

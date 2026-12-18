@@ -1295,6 +1295,10 @@ body [lang="tob"]:not(button) {
     cursor: pointer;
 }
 
+.bibtex-titulo {
+    padding-left: 1.25rem;
+}
+
 .bibtex-abrir:hover {
     color: var(--amarillo);
 }
