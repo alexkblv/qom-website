@@ -103,6 +103,8 @@ window.TEXTOS = {
     "publicaciones.titulo": { en: "Publications", qom: "" },
     "publicaciones.en": { en: "In", qom: "" },
     "publicaciones.ver": { en: "Read the paper", qom: "" },
+    "publicaciones.poster": { en: "Poster presented at the Second South American Natural Language Processing School", qom: "" },
+    "publicaciones.ver-poster": { en: "See the poster", qom: "" },
 
     "traductor.titulo": { en: "Online translator", qom: "" },
     "traductor.texto": {
@@ -168,7 +170,7 @@ window.TEXTOS = {
         en: "Everyone who contributed voices, transcriptions and translations knows the purpose and the limitations of the project and agreed to take part. All the people named here were also consulted about publishing their names.",
         qom: ""
     },
-    "inst.icc": { en: "Institute of Computer Science Research (UBA-CONICET)", qom: "" },
+    "inst.icc": { en: "Institute of Computer Science Research (CONICET-UBA)", qom: "" },
     "inst.il": { en: "Institute of Linguistics, Faculty of Philosophy and Letters (UBA)", qom: "" },
     "inst.conicet": { en: "National Scientific and Technical Research Council", qom: "" },
 
@@ -177,6 +179,9 @@ window.TEXTOS = {
     "citar.doi-articulo": { en: "Paper DOI", qom: "" },
     "citar.doi-datos": { en: "Data DOI", qom: "" },
     "citar.copiar": { en: "Copy", qom: "" },
+    "citar.otras": { en: "Other publications", qom: "" },
+    "citar.bib-jaiio": { en: "BibTeX · JAIIO article", qom: "" },
+    "citar.bib-poster": { en: "BibTeX · NLP School poster", qom: "" },
 
     "agradecimientos.titulo": { en: "Acknowledgements", qom: "" },
     "agradecimientos.trabajo": {

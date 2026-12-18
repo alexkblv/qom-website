@@ -1311,6 +1311,27 @@ body [lang="tob"]:not(button) {
     padding-bottom: 1rem;
 }
 
+.citar-otras {
+    grid-column: 1 / -1;
+}
+
+.citar-otras h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-stretch: 100%;
+    letter-spacing: 0;
+    padding-bottom: 0.6rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 2px solid var(--azul);
+}
+
+.citar-otras-lista {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: start;
+}
+
 /* ---------- Agradecimientos ---------- */
 
 .agradecimientos {
@@ -1492,6 +1513,7 @@ body [lang="tob"]:not(button) {
     .traductor-interior,
     .uso-interior,
     .citar-interior,
+    .citar-otras-lista,
     .pie-interior {
         grid-template-columns: minmax(0, 1fr);
     }

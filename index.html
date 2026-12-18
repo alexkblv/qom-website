@@ -23,10 +23,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400;1,500&family=Archivo:wdth,wght@100..125,400..800&display=swap">
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="stylesheet" href="style.css?v=6">
 
     <script src="config.js?v=3" defer></script>
-    <script src="textos.js?v=5" defer></script>
+    <script src="textos.js?v=6" defer></script>
     <script src="script.js?v=3" defer></script>
 </head>
 
@@ -331,13 +331,25 @@
                             </p>
                         </li>
                         <li class="referencia">
-                            <div class="pendiente"
-                                data-pendiente="Publicaciones: otras presentaciones (pósters de la Escuela de PLN, resumen para JAIIO)" data-cuando="luego"
-                                data-quien="VC">
-                                <p class="pendiente-etiqueta">Pendiente · VC</p>
-                                <p>Otras publicaciones y presentaciones: los pósters de la Escuela de PLN y el resumen
-                                    para las JAIIO, con su referencia y enlace.</p>
-                            </div>
+                            <p>Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B. (2026).
+                                <cite>Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y evaluación.</cite>
+                                JAIIO, Jornadas Argentinas de Informática, 12(5), 17–23.
+                            </p>
+                            <p class="referencia-enlaces">
+                                <a href="https://revistas.unlp.edu.ar/JAIIO/article/view/22846" target="_blank" rel="noopener" data-evento="open_paper_jaiio"><span
+                                        data-t="publicaciones.ver">Ver el artículo</span></a>
+                            </p>
+                        </li>
+                        <li class="referencia">
+                            <p>Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B. (2026).
+                                <cite>Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y evaluación.</cite>
+                                <span data-t="publicaciones.poster">Póster presentado en la Segunda Escuela Sudamericana
+                                    de Procesamiento de Lenguaje Natural</span>, Buenos Aires.
+                            </p>
+                            <p class="referencia-enlaces">
+                                <a href="https://south-american-nlp-school.dc.uba.ar/posters/paola-cuneo-corpus-qom.pdf" target="_blank" rel="noopener" data-evento="open_poster"><span
+                                        data-t="publicaciones.ver-poster">Ver el póster</span></a>
+                            </p>
                         </li>
                     </ol>
                 </div>
@@ -470,8 +482,7 @@
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Belu Ticona</p>
-                                <p class="persona-lugar">Departamento de Computación. Facultad de Ciencias Exactas y
-                                    Naturales. UBA</p>
+                                <p class="persona-lugar">George Mason University</p>
                                 <a class="correo" data-c="cmEuYWJ1LmNkQGFub2NpdGI=">bticona [arroba] dc.uba.ar</a>
                             </li>
                         </ul>
@@ -576,7 +587,7 @@
                             <li class="persona">
                                 <p class="persona-nombre">ICC</p>
                                 <p class="persona-lugar" data-t="inst.icc">Instituto de Investigación de Ciencias de la
-                                    Computación (UBA-CONICET)</p>
+                                    Computación (CONICET-UBA)</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">IL</p>
@@ -643,6 +654,59 @@
 }</code></pre>
                     <p class="copiado" aria-live="polite"></p>
                 </div>
+                <div class="citar-otras">
+                    <h3 data-t="citar.otras">Otras publicaciones</h3>
+                    <div class="citar-otras-lista">
+                        <div class="bibtex">
+                            <div class="bibtex-barra">
+                                <span data-t="citar.bib-jaiio">BibTeX · Artículo en JAIIO</span>
+                                <button class="copiar" type="button" data-copiar="bibtex-jaiio">
+                                    <span data-t="citar.copiar">Copiar</span>
+                                </button>
+                            </div>
+                            <pre id="bibtex-jaiio"><code>@article{jaiioEscuelaNLP2026lenguaqom,
+    title = "Lengua qom: creaci{\'o}n de un corpus de habla y de texto paralelo, aplicaciones y evaluaci{\'o}n",
+    author = "Cossio-Mercado, Christian  and
+      Cotik, Viviana  and
+      C{\'u}neo, Paola  and
+      Fern{\'a}ndez Urquiza, Macarena  and
+      Korablev, Aleksei  and
+      Tacconi, Temis  and
+      Ticona, Belu",
+    journal = "JAIIO, Jornadas Argentinas de Inform{\'a}tica",
+    volume = "12",
+    number = "5",
+    pages = "17--23",
+    year = "2026",
+    url = "https://revistas.unlp.edu.ar/JAIIO/article/view/22846"
+}</code></pre>
+                            <p class="copiado" aria-live="polite"></p>
+                        </div>
+                        <div class="bibtex">
+                            <div class="bibtex-barra">
+                                <span data-t="citar.bib-poster">BibTeX · Póster en la Escuela de PLN</span>
+                                <button class="copiar" type="button" data-copiar="bibtex-poster">
+                                    <span data-t="citar.copiar">Copiar</span>
+                                </button>
+                            </div>
+                            <pre id="bibtex-poster"><code>@misc{posterEscuelaNLP2026lenguaqom,
+    title = "Lengua qom: creaci{\'o}n de un corpus de habla y de texto paralelo, aplicaciones y evaluaci{\'o}n",
+    author = "Cossio-Mercado, Christian  and
+      Cotik, Viviana  and
+      C{\'u}neo, Paola  and
+      Fern{\'a}ndez Urquiza, Macarena  and
+      Korablev, Aleksei  and
+      Tacconi, Temis  and
+      Ticona, Belu",
+    howpublished = "Poster presented at the Second South American NLP School",
+    address = "Buenos Aires, Argentina",
+    year = "2026",
+    url = "https://south-american-nlp-school.dc.uba.ar/posters/paola-cuneo-corpus-qom.pdf"
+}</code></pre>
+                            <p class="copiado" aria-live="polite"></p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -670,7 +734,7 @@
                     <li>
                         <span class="logo-placa"><img src="assets/logo-ICC.png" alt="" width="358" height="199"
                                 loading="lazy"></span>
-                        <span>ICC (UBA-CONICET)</span>
+                        <span>ICC (CONICET-UBA)</span>
                     </li>
                     <li>
                         <span class="logo-placa"><img src="assets/logo-IL.png" alt="" width="536" height="308"
@@ -721,7 +785,6 @@
             data-quien="VC, AK"></li>
         <li class="pendiente" data-pendiente="Dominio propio (lenguaqom.com.ar): configurarlo en GitHub Pages"
             data-quien="PC"></li>
-        <li class="pendiente" data-pendiente="Afiliación de Belu: UBA o George Mason" data-quien="BT"></li>
         <li class="pendiente"
             data-pendiente="Equipo: ¿otro nombre para el grupo «Hablantes y traductores»? A Paola no la convence"
             data-quien="PC, VC"></li>
