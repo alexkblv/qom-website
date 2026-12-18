@@ -1328,8 +1328,40 @@ body [lang="tob"]:not(button) {
 .citar-otras-lista {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem;
+    gap: 2rem 3rem;
     align-items: start;
+}
+
+.cita-otra .cita-texto {
+    margin-top: 0;
+}
+
+.cita-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.5rem;
+    margin-top: 0.75rem;
+    font-size: var(--t-sm);
+}
+
+.cita-acciones .copiado {
+    padding: 0;
+    color: var(--verde-texto);
+    font-weight: 600;
+}
+
+.bibtex-oculto {
+    margin-top: 0.75rem;
+    padding: 1rem 1.25rem;
+    border-radius: 4px;
+    background: var(--azul-hondo);
+    color: var(--sobre-azul);
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 
 /* ---------- Agradecimientos ---------- */

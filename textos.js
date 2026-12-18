@@ -180,8 +180,8 @@ window.TEXTOS = {
     "citar.doi-datos": { en: "Data DOI", qom: "" },
     "citar.copiar": { en: "Copy", qom: "" },
     "citar.otras": { en: "Other publications", qom: "" },
-    "citar.bib-jaiio": { en: "BibTeX · JAIIO article", qom: "" },
-    "citar.bib-poster": { en: "BibTeX · NLP School poster", qom: "" },
+    "citar.poster": { en: "Poster presented at the <i>Second South American Natural Language Processing School</i>", qom: "" },
+    "citar.copiar-bibtex": { en: "Copy BibTeX", qom: "" },
 
     "agradecimientos.titulo": { en: "Acknowledgements", qom: "" },
     "agradecimientos.trabajo": {

@@ -171,7 +171,7 @@
     function iniciarCopiar() {
         document.querySelectorAll("[data-copiar]").forEach(function (boton) {
             var fuente = document.getElementById(boton.getAttribute("data-copiar"));
-            var aviso = boton.closest(".bibtex").querySelector(".copiado");
+            var aviso = boton.closest(".bibtex, .cita-otra").querySelector(".copiado");
             var temporizador;
             if (!fuente) return;
 
@@ -184,9 +184,17 @@
                 intento.then(function () {
                     aviso.textContent = mensaje("dinamico.copiado");
                 }).catch(function () {
+                    // Un BibTeX oculto se muestra para poder seleccionarlo, y se vuelve a
+                    // ocultar si se copió. Si no, queda a la vista y seleccionado.
+                    var oculto = fuente.hidden;
+                    fuente.hidden = false;
                     seleccionar(fuente);
                     var copiado = false;
                     try { copiado = document.execCommand("copy"); } catch (e) { copiado = false; }
+                    if (copiado && oculto) {
+                        fuente.hidden = true;
+                        window.getSelection().removeAllRanges();
+                    }
                     aviso.textContent = mensaje(copiado ? "dinamico.copiado" : "dinamico.copiar-error");
                 }).then(function () {
                     clearTimeout(temporizador);
