@@ -370,119 +370,12 @@
     }
 
     /* ------------------------------------------------------------------
-       Pendientes: arma la lista del aviso de borrador a partir de los
-       recuadros rojos (.pendiente con data-pendiente). Si no queda ninguno,
-       el aviso no aparece.
-       ------------------------------------------------------------------ */
-
-    function contarFaltantesQom() {
-        var claves = new Set();
-        document.querySelectorAll("[data-t]").forEach(function (el) { claves.add(el.getAttribute("data-t")); });
-        atributosOriginales.forEach(function (a) { claves.add(a.clave); });
-        var faltan = 0;
-        claves.forEach(function (clave) { if (!traduccion(clave, "qom")) faltan++; });
-        return faltan;
-    }
-
-    function itemPendiente(texto, quien, destino) {
-        var li = document.createElement("li");
-        var cuerpo = document.createElement("span");
-        if (destino) {
-            var enlace = document.createElement("a");
-            enlace.href = "#" + destino;
-            enlace.textContent = texto;
-            enlace.addEventListener("click", function () {
-                var objetivo = document.getElementById(destino);
-                if (!objetivo) return;
-                objetivo.classList.remove("resaltado");
-                void objetivo.offsetWidth;
-                objetivo.classList.add("resaltado");
-            });
-            cuerpo.appendChild(enlace);
-        } else {
-            cuerpo.textContent = texto;
-        }
-        if (quien) {
-            var persona = document.createElement("span");
-            persona.className = "quien";
-            persona.textContent = " (" + quien + ")";
-            cuerpo.appendChild(persona);
-        }
-        li.appendChild(cuerpo);
-        return li;
-    }
-
-    // Una lista numerada con título, en una franja de ancho completo.
-    // La numeración sigue de una lista a la otra.
-    function grupoPendientes(clave, titulo, items, desde) {
-        var grupo = document.createElement("section");
-        grupo.className = "borrador-grupo borrador-grupo-" + clave;
-        var interior = document.createElement("div");
-        interior.className = "borrador-interior";
-        var encabezado = document.createElement("h2");
-        encabezado.className = "borrador-titulo";
-        encabezado.textContent = titulo;
-        var lista = document.createElement("ol");
-        lista.className = "borrador-lista";
-        lista.style.counterReset = "pendiente " + (desde - 1);
-        items.forEach(function (li) { lista.appendChild(li); });
-        interior.appendChild(encabezado);
-        interior.appendChild(lista);
-        grupo.appendChild(interior);
-        return grupo;
-    }
-
-    function armarPendientes() {
-        var contenedor = document.getElementById("borrador");
-        if (!contenedor) return;
-
-        // Dos listas: lo que se puede completar ahora y lo que espera a que existan
-        // los datos, las publicaciones o las cuentas (data-cuando="luego").
-        var ahora = [];
-        var luego = [];
-
-        document.querySelectorAll(".pendiente[data-pendiente]").forEach(function (el, i) {
-            var enPagina = !el.closest(".pendientes-generales");
-            if (enPagina && !el.id) el.id = "pendiente-" + (i + 1);
-            var item = itemPendiente(
-                el.getAttribute("data-pendiente"),
-                el.getAttribute("data-quien"),
-                enPagina ? el.id : null
-            );
-            (el.getAttribute("data-cuando") === "luego" ? luego : ahora).push(item);
-        });
-
-        var faltanQom = contarFaltantesQom();
-        if (faltanQom) {
-            ahora.push(itemPendiente(
-                "Versión en qom: faltan " + faltanQom + " textos (se completan en textos.js)",
-                "PC, TT, VC",
-                null
-            ));
-        }
-
-        if (!ahora.length && !luego.length) return;
-
-        var detalles = document.createElement("details");
-        var resumen = document.createElement("summary");
-        resumen.innerHTML = '<span class="borrador-interior borrador-resumen"><span>Borrador para revisión: ' +
-            "<strong>" + ahora.length + " pendientes</strong> para ahora y <strong>" + luego.length +
-            "</strong> para más adelante, marcados en la página.</span></span>";
-        detalles.appendChild(resumen);
-        if (ahora.length) detalles.appendChild(grupoPendientes("ahora", "Para completar ahora", ahora, 1));
-        if (luego.length) detalles.appendChild(grupoPendientes("luego", "Para más adelante", luego, ahora.length + 1));
-        contenedor.appendChild(detalles);
-        contenedor.hidden = false;
-    }
-
-    /* ------------------------------------------------------------------
        Inicio
        ------------------------------------------------------------------ */
 
     function iniciar() {
         if (new URLSearchParams(location.search).has("claves")) raiz.classList.add("ver-claves");
         prepararIdiomas();
-        armarPendientes();
         iniciarSelectorIdioma();
         iniciarMenu();
         iniciarCorreos();

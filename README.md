@@ -12,7 +12,7 @@ JavaScript, sin herramientas de compilación) publicada con GitHub Pages.
 | `textos.js` | Los mismos textos en inglés y en qom |
 | `config.js` | Contador de visitas (GoatCounter o Plausible) y registros de Zenodo |
 | `style.css` | El diseño |
-| `script.js` | Idiomas, menú, correos, estadísticas y lista de pendientes |
+| `script.js` | Idiomas, menú, correos y estadísticas |
 | `assets/` | Logos, ícono de la pestaña e imagen para compartir el enlace |
 
 Todo se puede editar desde la web de GitHub: abrir el archivo, tocar el lápiz, cambiar y
@@ -22,19 +22,15 @@ vieja, subir el número `?v=` con el que `index.html` los carga (por ejemplo, de
 
 ## Pendientes
 
-Lo que todavía falta está marcado en la página con recuadros, y arriba aparece un aviso rojo
-con la lista completa y quién completa cada cosa. La lista tiene dos partes: lo que se puede
-completar ahora (recuadros rojos) y lo que espera a que existan los datos, las publicaciones o
-las cuentas (recuadros grises, marcados con `data-cuando="luego"`). Cuando no quede ningún
-pendiente, el aviso desaparece solo.
+Lo que todavía falta está marcado en la página con recuadros: rojos para lo que se puede
+completar ahora y grises para lo que espera a que existan los datos, las publicaciones o las
+cuentas (marcados con `data-cuando="luego"`). La lista completa de pendientes se lleva en la
+planilla de revisión del equipo.
 
 Para completar uno, buscar en `index.html` el bloque con `class="pendiente"` y reemplazarlo
 por el contenido final. Por ejemplo, el botón «Descargar los datos»: cuando exista el
 registro en Zenodo, poner su dirección en `href`, agregar `data-evento="download_dataset"`
 y borrar `pendiente`, `pendiente-boton`, `data-pendiente` y `data-quien`.
-
-Los pendientes que no tienen un lugar en la página están al final de `index.html`, en la
-lista `pendientes-generales`. Se borran igual, cuando estén resueltos.
 
 ## Cambios frecuentes
 
