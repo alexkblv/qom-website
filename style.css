@@ -1036,13 +1036,9 @@ body [lang="tob"]:not(button) {
     max-width: 66ch;
 }
 
-.referencia .bibtex {
-    margin-top: 0.5rem;
-}
-
 .referencia-extras {
     align-items: center;
-    margin-top: 0.75rem;
+    margin-top: 0;
 }
 
 .referencia-extras .pendiente {
@@ -1397,89 +1393,76 @@ body [lang="tob"]:not(button) {
 
 /* ---------- BibTeX ---------- */
 
+/* «Copiar BibTeX» se ve como los enlaces de la referencia, con otro ícono. */
+.copiar-bibtex {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 0.09em;
+    text-underline-offset: 0.2em;
+    text-decoration-color: var(--verde);
+    cursor: pointer;
+}
+
+.copiar-bibtex:hover {
+    text-decoration-color: currentColor;
+}
+
+.copiar-bibtex::after {
+    content: "";
+    width: 0.95em;
+    height: 0.95em;
+    flex: none;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 9h11v11H9zM5 15H4V4h11v1' fill='none' stroke='black' stroke-width='2.2'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 9h11v11H9zM5 15H4V4h11v1' fill='none' stroke='black' stroke-width='2.2'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.copiar-bibtex .copiar-hecho,
+.copiar-bibtex.hecho .copiar-texto {
+    display: none;
+}
+
+.copiar-bibtex.hecho .copiar-hecho {
+    display: inline;
+}
+
+.copiar-bibtex.hecho {
+    color: var(--verde-texto);
+    text-decoration-color: transparent;
+}
+
+.copiar-bibtex.hecho::after {
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12.5l5 5L20 6.5' fill='none' stroke='black' stroke-width='2.8'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 12.5l5 5L20 6.5' fill='none' stroke='black' stroke-width='2.8'/%3E%3C/svg%3E");
+}
+
+/* El texto de la cita queda oculto; solo aparece si no se pudo copiar. */
 .bibtex {
     min-width: 0;
+}
+
+.bibtex .copiado {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.bibtex.abierto {
+    margin-top: 0.5rem;
     background: var(--azul-hondo);
     color: var(--sobre-azul);
     border-radius: 4px;
-}
-
-.bibtex :focus-visible {
-    outline-color: var(--amarillo);
-}
-
-.bibtex-barra {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 0.75rem;
-    padding: 0.6rem 0.75rem 0.6rem 0;
-    border-bottom: 1px solid transparent;
-    font-size: var(--t-sm);
-    font-weight: 600;
-}
-
-.bibtex.abierto .bibtex-barra {
-    border-bottom-color: oklch(0.4 0.06 258);
-}
-
-.bibtex-abrir {
-    flex: 1;
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    min-height: 2.5rem;
-    padding: 0 0 0 1.25rem;
-    border: 0;
-    background: transparent;
-    color: inherit;
-    font: inherit;
-    text-align: left;
-    cursor: pointer;
-}
-
-.bibtex-titulo {
-    padding-left: 1.25rem;
-}
-
-.bibtex-abrir:hover {
-    color: var(--amarillo);
-}
-
-.bibtex-flecha {
-    width: 0.8em;
-    height: 0.8em;
-    flex: none;
-    background: currentColor;
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5l7 7-7 7' fill='none' stroke='black' stroke-width='3'/%3E%3C/svg%3E") center / contain no-repeat;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 5l7 7-7 7' fill='none' stroke='black' stroke-width='3'/%3E%3C/svg%3E") center / contain no-repeat;
-    transition: transform 0.2s var(--salida);
-}
-
-.bibtex.abierto .bibtex-flecha {
-    transform: rotate(90deg);
-}
-
-.copiar {
-    min-height: 2.5rem;
-    padding: 0.35rem 1rem;
-    border: 1.5px solid var(--sobre-azul-2);
-    border-radius: 3px;
-    background: transparent;
-    color: var(--sobre-azul);
-    font: inherit;
-    cursor: pointer;
-}
-
-.copiar:hover {
-    background: var(--sobre-azul);
-    color: var(--azul-hondo);
-}
-
-.copiar.hecho {
-    border-color: var(--amarillo);
-    background: var(--amarillo);
-    color: var(--azul-hondo);
 }
 
 .bibtex pre {
@@ -1492,15 +1475,15 @@ body [lang="tob"]:not(button) {
     overflow-wrap: anywhere;
 }
 
-.copiado {
-    padding: 0 1.25rem;
+.bibtex.abierto .copiado {
+    position: static;
+    width: auto;
+    height: auto;
+    clip: auto;
+    white-space: normal;
+    padding: 0 1.25rem 1rem;
     font-size: var(--t-sm);
     color: var(--amarillo);
-}
-
-.copiado:not(:empty) {
-    padding-top: 0.25rem;
-    padding-bottom: 1rem;
 }
 
 /* ---------- Financiamiento ---------- */

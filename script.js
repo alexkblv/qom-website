@@ -157,26 +157,13 @@
     }
 
     /* ------------------------------------------------------------------
-       Citas en BibTeX: cada bloque se abre y se cierra con su barra. El
-       botón «Copiar» copia el texto aunque el bloque esté cerrado.
+       Citas en BibTeX: «Copiar BibTeX» copia el texto, que queda oculto.
+       Solo se muestra si el navegador no deja copiar, para copiarlo a mano.
        ------------------------------------------------------------------ */
 
     function mostrarBibtex(bloque, abrir) {
-        var boton = bloque.querySelector(".bibtex-abrir");
-        if (!boton) return;
-        var codigo = document.getElementById(boton.getAttribute("aria-controls"));
-        codigo.hidden = !abrir;
-        boton.setAttribute("aria-expanded", String(abrir));
+        bloque.querySelector("pre").hidden = !abrir;
         bloque.classList.toggle("abierto", abrir);
-    }
-
-    function iniciarBibtex() {
-        document.querySelectorAll(".bibtex-abrir").forEach(function (boton) {
-            var bloque = boton.closest(".bibtex");
-            boton.addEventListener("click", function () {
-                mostrarBibtex(bloque, !bloque.classList.contains("abierto"));
-            });
-        });
     }
 
     function seleccionar(el) {
@@ -210,7 +197,7 @@
     function iniciarCopiar() {
         document.querySelectorAll("[data-copiar]").forEach(function (boton) {
             var fuente = document.getElementById(boton.getAttribute("data-copiar"));
-            var bloque = boton.closest(".bibtex");
+            var bloque = fuente && fuente.closest(".bibtex");
             var aviso = bloque && bloque.querySelector(".copiado");
             var temporizador;
             if (!fuente || !aviso) return;
@@ -226,7 +213,7 @@
             }
 
             function fallar() {
-                // Se abre el bloque con el texto seleccionado para copiarlo a mano.
+                // Se muestra el texto, ya seleccionado, para copiarlo a mano.
                 mostrarBibtex(bloque, true);
                 seleccionar(fuente);
                 avisar(false);
@@ -499,7 +486,6 @@
         iniciarSelectorIdioma();
         iniciarMenu();
         iniciarCorreos();
-        iniciarBibtex();
         iniciarCopiar();
         iniciarEventos();
         aplicarIdioma(idiomaInicial());

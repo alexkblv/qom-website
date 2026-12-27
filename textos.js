@@ -199,7 +199,8 @@ window.TEXTOS = {
     "citar.datos-de": { en: "Data:", qom: "" },
     "citar.conjunto": { en: "data set", qom: "" },
     "citar.referencia": { en: "Reference", qom: "" },
-    "citar.copiar": { en: "Copy", qom: "" },
+    "citar.copiar-bibtex": { en: "Copy BibTeX", qom: "" },
+    "citar.copiado": { en: "Copied", qom: "" },
 
     "financiamiento.titulo": { en: "Funding", qom: "" },
     "financiamiento.trabajo": { en: "This work was funded by Lacuna Fund.", qom: "" },

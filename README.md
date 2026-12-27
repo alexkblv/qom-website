@@ -77,9 +77,8 @@ El resultado va en `data-c="..."`. Dentro del enlace se deja la dirección escri
 ### Agregar una publicación
 
 Copiar un bloque `<li class="referencia">` de la sección Publicaciones. Cada uno lleva la
-referencia, sus enlaces y una barra «BibTeX» que se abre y se cierra, con un botón
-«Copiar». El `id` del `<pre>` tiene que ser único y repetirse en `aria-controls` y en
-`data-copiar`.
+referencia, sus enlaces y un botón «Copiar BibTeX», que copia el texto del `<pre>` oculto.
+El `id` del `<pre>` tiene que ser único y repetirse en el `data-copiar` del botón.
 
 ### Estadísticas de visitas, clics y descargas
 
