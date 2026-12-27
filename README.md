@@ -63,9 +63,8 @@ Copiar un bloque `<li class="persona">` de la sección Equipo y cambiar nombre, 
 trabajo y rol. Si el rol se traduce, darle una clave nueva (`data-t="rol.nombre"`) y
 agregarla en `textos.js`.
 
-El equipo tiene un solo contacto, escrito sin arroba (`qlaqtaqa gmail.com`) al final del
-grupo «Impulso y coordinación». El correo del pie sí va codificado, para que no lo junten
-los robots que mandan spam. Para codificar otro, abrir el sitio, abrir la consola del
+El equipo tiene un solo contacto, al final del grupo «Impulso y coordinación». Ese correo
+y el del pie van codificados, para que no los junten los robots que mandan spam. Para codificar otro, abrir el sitio, abrir la consola del
 navegador (F12) y escribir:
 
 ```js

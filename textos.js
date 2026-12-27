@@ -22,7 +22,6 @@ window.TEXTOS = {
 
     "nav.etiqueta": { en: "Sections", qom: "" },
     "nav.menu": { en: "Menu", qom: "" },
-    "nav.inicio": { en: "Home", qom: "" },
     "nav.lengua": { en: "The Qom language", qom: "" },
     "nav.recursos": { en: "Resources", qom: "" },
     "nav.traductor": { en: "Translator", qom: "" },
@@ -62,33 +61,35 @@ window.TEXTOS = {
     "mapa.equipo": { en: "Team", qom: "" },
     "mapa.equipo-nota": { en: "Researchers and collaborators.", qom: "" },
     "proyecto.mas-tecnologia": { en: "How does technology help languages?", qom: "" },
-    "comunidad.titulo": { en: "With the Qom community of Derqui", qom: "" },
+    "comunidad.titulo": { en: "A history of collaborative work in Derqui", qom: "" },
     "comunidad.p1": {
-        en: "Our work with the Qom neighborhood of <span lang=\"tob\">Daviaxaiqui</span>, also known as the “barrio toba”, in Presidente Derqui (Pilar district, Buenos Aires province), began in 2001, long before the current project. About 50 kilometers from the city of Buenos Aires, the neighborhood was formed by Qom families who migrated from the Chaco region, with which they keep close ties today. Since then we have carried out <a href=\"https://revistascientificas.filo.uba.ar/index.php/sys/article/view/5892/5241\">collaborative projects</a> of language documentation and revitalization, involving researchers, students and community members.",
+        en: "Our ties with the Qom neighborhood of <span lang=\"tob\">Daviaxaiqui</span>, also known as the “barrio toba”, in Presidente Derqui (Pilar district, Buenos Aires province), began in 2001, long before the current project. About 50 kilometers from the city of Buenos Aires, the neighborhood was formed through the migration of Qom families from the Chaco region, with which they keep close ties to this day. Since then we have promoted <a href=\"https://revistascientificas.filo.uba.ar/index.php/sys/article/view/5892/5241\" target=\"_blank\" rel=\"noopener\">collaborative projects</a> of language documentation and strengthening, involving researchers, students and community members.",
         qom: ""
     },
     "comunidad.p2": {
-        en: "The workshops for studying and reflecting on the Qom language and culture began in 2002. They brought together different generations (elders, adults, young people and children) with researchers and students from the University of Buenos Aires, coordinated by the linguist Cristina Messineo and the anthropologist Ana Dell’Arciprete. Over the years, this joint work produced outreach and educational materials, documented stories and other forms of Qom verbal art, and trained community members to take part in researching and teaching their language and culture. (In recognition of this collaborative work, the team received the 2003 <a href=\"https://www.ssila.org/es/premio-ken-hale\">Ken Hale Prize</a> from the Society for the Study of the Indigenous Languages of the Americas.)",
+        en: "The workshops for studying and reflecting on the Qom language and culture began in 2002. They brought together people of different generations (elders, adults, young people and children) with researchers and students from the University of Buenos Aires, coordinated by the linguist Cristina Messineo and the anthropologist Ana Dell’Arciprete. Over the years, this shared work produced outreach and educational materials, documentation of the language, recordings of stories and other forms of Qom verbal art, and training for community members to take part in researching and teaching their language and culture. In recognition of this collaborative experience, the team received the 2003 <a href=\"https://www.ssila.org/es/premio-ken-hale\" target=\"_blank\" rel=\"noopener\">Ken Hale Prize</a> from the Society for the Study of the Indigenous Languages of the Americas.",
         qom: ""
     },
     "comunidad.p3": {
-        en: "The results of this journey include publications and resources created together with the community, among them the book <a href=\"https://chacoindigena.net/wp-content/uploads/2020/07/Lo%E2%80%99onatacpi-na-qom-Derqui-l%E2%80%99ecpi-%E2%80%93-Materiales-didacticos-del-taller-de-lengua-y-cultura-toba-en-Derqui-BsAs.pdf\"><cite lang=\"tob\">Lo’onatacpi na qom Derquil’ecpi</cite></a>, which gathers part of the work from the early stages. The work has also accompanied new forms of cultural expression and transmission, such as <a href=\"https://www.instagram.com/eskinaqom/\">Qom rap</a>, through ties with young musicians who reclaim their language and culture. This shared history continues in the current project, which recognizes its Qom collaborators as essential participants in producing, translating and reviewing the materials.",
+        en: "The results of this journey include several publications and resources created together with the community, among them the book <a href=\"https://chacoindigena.net/wp-content/uploads/2020/07/Lo%E2%80%99onatacpi-na-qom-Derqui-l%E2%80%99ecpi-%E2%80%93-Materiales-didacticos-del-taller-de-lengua-y-cultura-toba-en-Derqui-BsAs.pdf\" target=\"_blank\" rel=\"noopener\"><cite lang=\"tob\">Lo’onatacpi na qom Derquil’ecpi</cite></a>, which gathers part of the work from the early stages. This history has also accompanied new forms of cultural expression and transmission, such as <a href=\"https://www.instagram.com/eskinaqom/\" target=\"_blank\" rel=\"noopener\">Qom rap</a>, through ties with young musicians who reclaim their language and culture.",
         qom: ""
     },
+    "comunidad.p4": { en: "This history of collaboration continues in the current project, which recognizes its Qom collaborators as protagonists in producing, translating and reviewing the materials.", qom: "" },
 
     "lengua.titulo": { en: "The Qom language", qom: "" },
     "lengua.p1": {
-        en: "<span lang=\"tob\">Qom l’aqtaqa</span> (also known as Toba) is an Indigenous language of the Guaycuruan family, related to Moqoit (Mocoví), Pilagá, Qom lé’k and Kadiwéu. Its ancestral territory spans the Gran Chaco, with communities in the provinces of Chaco, Formosa and Salta. Since the mid-20th century, migration has also brought the language to cities in Santa Fe and Buenos Aires. Far from being a single uniform language, Qom has a rich variety of dialects arranged as a continuum, where mutual understanding depends on how close the communities are to each other geographically.",
+        en: "<span lang=\"tob\">Qom l’aqtaqa</span> (also known as Toba) is an Indigenous language of the Guaycuruan family, related to Moqoit (Mocoví), Pilagá and Kadiwéu. Its ancestral territory spans the Gran Chaco region, mainly the present-day provinces of Chaco, Formosa and Salta. Since the mid-20th century, migration has also brought the language to cities in Santa Fe and Buenos Aires. Far from being a uniform block, Qom has a rich variety of dialects arranged in a continuum, where the degree of mutual understanding varies with the geographic distance between communities.",
         qom: ""
     },
     "lengua.p2": {
-        en: "Although Qom has been an official language of Chaco province since 2010 (alongside Spanish, Moqoit and Wichí), its current sociolinguistic situation is varied and changes across regions, generations and settings. In rural areas the language remains strong, but in cities it faces a critical situation because transmission between generations has been interrupted: Spanish predominates among children and young people, whose competence is often limited to receptive bilingualism (they understand some phrases but do not speak the language fluently). In this scenario, the vitality of Qom in the city finds refuge in religious spaces, artistic expression, and community and academic projects. Despite these challenges, the language remains a key pillar of Qom identity and continues to make its way into community life, the media and digital environments.",
+        en: "Since 2010, Qom has been an official language of Chaco province, together with Moqoit and Wichí. However, its current sociolinguistic situation is varied and changes across regions, generations and settings. In some rural areas the language remains widely used, while in cities it faces challenges linked to the interruption of transmission between generations. There, Spanish predominates among children and young people, and many people understand Qom but have fewer opportunities to speak it. In response, religious spaces, artistic expression, and community and academic initiatives help keep and widen the settings where the language is used. Despite the challenges, Qom remains central to the identity and social life of the Qom people, and it keeps gaining presence on social media and in digital environments.",
         qom: ""
     },
     "lengua.enlaces": { en: "Links of interest", qom: "" },
     "lengua.mas-enlaces": { en: "More links", qom: "" },
 
     "recursos.titulo": { en: "Resources", qom: "" },
+    "recursos.bajada": { en: "Text and speech corpora in Qom and Spanish, and a Qom–Spanish translation tool.", qom: "" },
     "texto.tipo": { en: "Text corpus and machine translator", qom: "" },
     "texto.descripcion": {
         en: "A Qom–Spanish parallel corpus: a collection of texts that express the same content in Qom and in Spanish. Most of it comes from existing parallel texts that were originally available as PDFs. Some texts were aligned as part of this work. The whole corpus is available in a machine-readable format (CSV).",
@@ -180,7 +181,7 @@ window.TEXTOS = {
     "rol.coordinacion-voz": { en: "Recording coordination · Voice", qom: "" },
     "rol.voz": { en: "Voice", qom: "" },
     "equipo.fallecido": { en: "(deceased)", qom: "" },
-    "equipo.otras-voces": { en: "Fifteen more people also took part with their voices.", qom: "" },
+    "equipo.otras-voces": { en: "These people also took part with their voices:", qom: "" },
     "equipo.consentimiento": {
         en: "Everyone who contributed voices, transcriptions and translations knows the purpose and the limitations of the project and agreed to take part. All the people named here were also consulted about publishing their names.",
         qom: ""
@@ -210,6 +211,7 @@ window.TEXTOS = {
     "pie.contacto": { en: "Contact", qom: "" },
     "pie.licencia": { en: "License", qom: "" },
     "pie.licencia-pendiente": { en: "To be decided", qom: "" },
+    "pie.credito": { en: "Website by Pablo Laciana, Aleksei Korablev, Viviana Cotik and Paola Cúneo.", qom: "" },
     "pie.descargo": {
         en: "The views expressed on this site do not necessarily represent those of Lacuna Fund, its Steering Committee, its funders or Meridian Institute.",
         qom: ""
@@ -241,8 +243,8 @@ window.TEXTOS = {
     "dinamico.panel": { es: "Ver el panel", en: "See the dashboard", qom: "" },
     "dinamico.sin-dato": { es: "Todavía sin datos", en: "No data yet", qom: "" },
     "dinamico.aviso-qom": {
-        es: "Esta página todavía no está traducida al qom. Mientras tanto, los textos que faltan se muestran en español.",
-        en: "This page is not translated into Qom yet. Meanwhile, missing texts are shown in Spanish.",
+        es: "La traducción al qom está en proceso. Mientras tanto, los textos que faltan se muestran en español.",
+        en: "The Qom translation is in progress. Meanwhile, missing texts are shown in Spanish.",
         qom: ""
     }
 };

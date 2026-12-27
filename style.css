@@ -864,6 +864,17 @@ body [lang="tob"]:not(button) {
 
 /* ---------- Recursos ---------- */
 
+.recursos h2 {
+    margin-bottom: 1rem;
+}
+
+.recursos-bajada {
+    max-width: 52ch;
+    margin-bottom: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+    font-size: var(--t-lg);
+    color: var(--tinta-2);
+}
+
 .recurso {
     display: grid;
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -1342,6 +1353,23 @@ body [lang="tob"]:not(button) {
     color: var(--tinta-2);
 }
 
+.otras-voces {
+    display: grid;
+    gap: 0.45rem;
+    margin-top: 0.6rem;
+    font-size: var(--t-sm);
+    line-height: 1.35;
+}
+
+.otras-voces li {
+    font-weight: 600;
+}
+
+.otras-voces span {
+    font-weight: 400;
+    color: var(--tinta-2);
+}
+
 .equipo-contacto .correo {
     margin-top: 0;
     font-size: inherit;
@@ -1576,10 +1604,15 @@ body [lang="tob"]:not(button) {
     color: var(--sobre-azul);
 }
 
-.pie-descargo {
+.pie-credito {
     grid-column: 1 / -1;
     padding-top: 1.5rem;
     border-top: 1px solid oklch(0.4 0.06 258);
+    font-size: var(--t-sm);
+}
+
+.pie-descargo {
+    grid-column: 1 / -1;
     font-size: var(--t-xs);
     color: var(--sobre-azul-2);
     max-width: 90ch;
