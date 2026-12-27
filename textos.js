@@ -211,7 +211,7 @@ window.TEXTOS = {
     "pie.contacto": { en: "Contact", qom: "" },
     "pie.licencia": { en: "License", qom: "" },
     "pie.licencia-pendiente": { en: "To be decided", qom: "" },
-    "pie.credito": { en: "Website by Pablo Laciana, Aleksei Korablev, Viviana Cotik and Paola Cúneo.", qom: "" },
+    "pie.credito": { en: "Website by Aleksei Korablev, Pablo Laciana, Viviana Cotik and Paola Cúneo.", qom: "" },
     "pie.descargo": {
         en: "The views expressed on this site do not necessarily represent those of Lacuna Fund, its Steering Committee, its funders or Meridian Institute.",
         qom: ""
