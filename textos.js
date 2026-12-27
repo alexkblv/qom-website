@@ -14,7 +14,7 @@
 */
 window.TEXTOS = {
     "pagina.titulo": {
-        en: "Language Technologies for Qom: QomL’aqtaqa, QomSpeech and translator",
+        en: "Language Technologies for Qom: QomL’aqtaqa, NaSaxataq and translator",
         qom: ""
     },
     "saltar": { en: "Skip to content", qom: "" },
@@ -22,19 +22,23 @@ window.TEXTOS = {
 
     "nav.etiqueta": { en: "Sections", qom: "" },
     "nav.menu": { en: "Menu", qom: "" },
-    "nav.comunidad": { en: "Community", qom: "" },
+    "nav.inicio": { en: "Home", qom: "" },
+    "nav.lengua": { en: "The Qom language", qom: "" },
     "nav.recursos": { en: "Resources", qom: "" },
     "nav.traductor": { en: "Translator", qom: "" },
     "nav.equipo": { en: "Team", qom: "" },
-    "nav.citar": { en: "Cite", qom: "" },
+    "nav.publicaciones": { en: "Publications", qom: "" },
     "idiomas.etiqueta": { en: "Language", qom: "" },
 
     "portada.y": { en: "and", qom: "" },
     "portada.titulo": { en: "The Qom language in the digital world", qom: "" },
     "portada.bajada": { en: "Resources and tools for working with text and speech", qom: "" },
-    "accion.traductor": { en: "Try the translator", qom: "" },
+    "accion.traductor": {
+        en: "Try the translator <span class=\"boton-nota\">(first use may take 1–2 minutes)</span>",
+        qom: ""
+    },
     "portada.nota-traductor": {
-        en: "The translator opens in a new tab. The first time it can take a minute or two to load.",
+        en: "The translator opens in a new tab.",
         qom: ""
     },
     "accion.datos": { en: "Download the data", qom: "" },
@@ -46,7 +50,19 @@ window.TEXTOS = {
         en: "We present digital resources and tools created for the Qom language, designed to work with both written texts and voice recordings. These resources complement each other and aim to strengthen the presence of Indigenous languages in the digital world, supporting the development of more inclusive language technologies.",
         qom: ""
     },
-    "proyecto.mas-lengua": { en: "More about the Qom language", qom: "" },
+    "mapa.titulo": { en: "On this page", qom: "" },
+    "mapa.lengua": { en: "The Qom language", qom: "" },
+    "mapa.lengua-nota": { en: "Who speaks it and where", qom: "" },
+    "mapa.comunidad": { en: "Derqui community", qom: "" },
+    "mapa.comunidad-nota": { en: "Work with the Qom neighborhood", qom: "" },
+    "mapa.texto-nota": { en: "Qom–Spanish text corpus", qom: "" },
+    "mapa.voz-nota": { en: "Speech corpus", qom: "" },
+    "mapa.traductor": { en: "Translator", qom: "" },
+    "mapa.traductor-nota": { en: "Qom ⇄ Spanish, online", qom: "" },
+    "mapa.publicaciones": { en: "Publications", qom: "" },
+    "mapa.publicaciones-nota": { en: "Papers, posters and how to cite", qom: "" },
+    "mapa.equipo": { en: "Team", qom: "" },
+    "mapa.equipo-nota": { en: "The people behind the project", qom: "" },
     "proyecto.mas-tecnologia": { en: "How does technology help languages?", qom: "" },
     "comunidad.titulo": { en: "With the Qom community of Derqui", qom: "" },
     "comunidad.p1": {
@@ -105,13 +121,13 @@ window.TEXTOS = {
     "publicaciones.ver": { en: "Read the paper", qom: "" },
     "publicaciones.poster": { en: "Poster presented at the Second South American Natural Language Processing School", qom: "" },
     "publicaciones.ver-poster": { en: "See the poster", qom: "" },
+    "publicaciones.americasnlp-poster": { en: "Poster and oral presentation at AmericasNLP 2026", qom: "" },
 
     "traductor.titulo": { en: "Online translator", qom: "" },
     "traductor.texto": {
         en: "Try our interactive tool and see how technology translates texts automatically between Qom and Spanish, using this project’s models.",
         qom: ""
     },
-    "traductor.boton": { en: "Open the translator", qom: "" },
     "traductor.codigo": { en: "Translator code on GitHub", qom: "" },
     "traductor.aviso-direcciones": { en: "It works in both directions: Qom to Spanish and Spanish to Qom.", qom: "" },
     "traductor.aviso-prueba": {
@@ -122,7 +138,7 @@ window.TEXTOS = {
         en: "The server shuts down automatically when it is not in use, so the first translation can take one to two minutes. This can also happen the first time you switch the translation direction. Once the service is running, later translations take only a few seconds.",
         qom: ""
     },
-    "ejemplos.titulo": { en: "Examples", qom: "" },
+    "ejemplos.titulo": { en: "Examples from the parallel corpus", qom: "" },
     "ejemplos.fuente-arte-verbal": {
         en: "<cite>Arte verbal qom. Consejos, rogativas y relatos</cite>, Messineo and Maidana, 2014, p. 81.",
         qom: ""
@@ -146,17 +162,17 @@ window.TEXTOS = {
     "uso.visitas": { en: "Visits to this site", qom: "" },
 
     "equipo.titulo": { en: "Team", qom: "" },
-    "equipo.miembros": { en: "Project members", qom: "" },
+    "equipo.miembros": { en: "Leadership and coordination", qom: "" },
+    "equipo.contacto": { en: "Contact:", qom: "" },
     "equipo.colaboradores": { en: "Collaborators", qom: "" },
     "equipo.hablantes": { en: "Speakers and translators", qom: "" },
     "equipo.instituciones": { en: "Institutions", qom: "" },
-    "rol.aleksei": {
-        en: "Building the computational corpus, research, model training and translator development",
-        qom: ""
-    },
-    "rol.macarena": { en: "Corpus building and translator evaluation", qom: "" },
-    "rol.pablo": { en: "Corpus building and tool development", qom: "" },
+    "rol.aleksei": { en: "Corpus digitization and development of the machine translator", qom: "" },
+    "rol.macarena": { en: "Evaluation of the machine translator", qom: "" },
+    "rol.pablo": { en: "Corpus alignment and development of an audio–text alignment tool", qom: "" },
     "rol.victoria": { en: "Anthropological advice", qom: "" },
+    "rol.anotacion": { en: "Linguistic annotation", qom: "" },
+    "rol.asr": { en: "Automatic speech recognition (ASR)", qom: "" },
     "rol.coordinacion-transcripcion-voz": {
         en: "Recording coordination · Transcription and translation · Voice",
         qom: ""
@@ -171,24 +187,24 @@ window.TEXTOS = {
         qom: ""
     },
     "inst.icc": { en: "Institute of Computer Science Research (CONICET-UBA)", qom: "" },
+    "inst.dc": { en: "Department of Computer Science, Faculty of Exact and Natural Sciences (UBA)", qom: "" },
     "inst.il": { en: "Institute of Linguistics, Faculty of Philosophy and Letters (UBA)", qom: "" },
     "inst.conicet": { en: "National Scientific and Technical Research Council", qom: "" },
 
-    "citar.titulo": { en: "How to cite", qom: "" },
-    "citar.texto": { en: "If you use these resources in your work, please cite the paper.", qom: "" },
-    "citar.doi-articulo": { en: "Paper DOI", qom: "" },
-    "citar.doi-datos": { en: "Data DOI", qom: "" },
-    "citar.copiar": { en: "Copy", qom: "" },
-    "citar.otras": { en: "Other publications", qom: "" },
-    "citar.poster": { en: "Poster presented at the <i>Second South American Natural Language Processing School</i>", qom: "" },
-
-    "agradecimientos.titulo": { en: "Acknowledgements", qom: "" },
-    "agradecimientos.trabajo": {
-        en: "This work was supported by Lacuna Fund, the Institute of Linguistics (UBA), the ICC (CONICET-UBA) and the Department of Computer Science (UBA).",
+    "citar.titulo": { en: "How to cite the data", qom: "" },
+    "citar.texto": {
+        en: "If you use any of the resources available on this site, please cite the corresponding dataset with the following references.",
         qom: ""
     },
-    "agradecimientos.datos": {
-        en: "The datasets were created with support from Lacuna Fund, Google.org, the Institute of Linguistics (UBA) and the ICC (CONICET-UBA).",
+    "citar.datos-de": { en: "Data:", qom: "" },
+    "citar.conjunto": { en: "data set", qom: "" },
+    "citar.referencia": { en: "Reference", qom: "" },
+    "citar.copiar": { en: "Copy", qom: "" },
+
+    "financiamiento.titulo": { en: "Funding", qom: "" },
+    "financiamiento.trabajo": { en: "This work was funded by Lacuna Fund.", qom: "" },
+    "financiamiento.datos": {
+        en: "The datasets were created with support from Lacuna Fund and Google.org.",
         qom: ""
     },
 

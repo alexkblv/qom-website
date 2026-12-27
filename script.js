@@ -157,9 +157,8 @@
     }
 
     /* ------------------------------------------------------------------
-       Citas en BibTeX: el bloque del artículo principal está siempre
-       abierto; los demás se abren y se cierran con su barra. El botón
-       «Copiar» copia el texto aunque el bloque esté cerrado.
+       Citas en BibTeX: cada bloque se abre y se cierra con su barra. El
+       botón «Copiar» copia el texto aunque el bloque esté cerrado.
        ------------------------------------------------------------------ */
 
     function mostrarBibtex(bloque, abrir) {
@@ -248,18 +247,21 @@
     }
 
     /* ------------------------------------------------------------------
-       Estadísticas: visitas y clics (Plausible) y cifras de Zenodo.
+       Estadísticas: visitas y clics (GoatCounter o Plausible) y cifras de
+       Zenodo.
        ------------------------------------------------------------------ */
 
+    var goatcounter = CONFIG.goatcounter || {};
     var plausible = CONFIG.plausible || {};
     var registrosZenodo = (CONFIG.zenodo && CONFIG.zenodo.registros) || [];
-    var cifras = { descargas: null, vistas: null };
+    var cifras = { descargas: null, vistas: null, visitas: null };
     var estadoCifras = registrosZenodo.length ? "dinamico.cifras-cargando" : "dinamico.cifras-sin-registros";
 
     function iniciarEventos() {
-        var activo = Boolean(plausible.dominio);
+        var conGoatcounter = Boolean(goatcounter.codigo);
+        var conPlausible = Boolean(plausible.dominio);
 
-        if (activo) {
+        if (conPlausible) {
             var script = document.createElement("script");
             script.defer = true;
             script.src = plausible.script || "https://plausible.io/js/script.tagged-events.js";
@@ -269,15 +271,41 @@
 
         document.querySelectorAll("[data-evento]").forEach(function (el) {
             var evento = el.getAttribute("data-evento");
-            if (activo) {
-                // Plausible registra los clics en elementos con esta clase.
-                el.classList.add("plausible-event-name=" + evento);
-            } else {
+            // GoatCounter cuenta los clics en elementos con este atributo; Plausible, con esta clase.
+            if (conGoatcounter) el.setAttribute("data-goatcounter-click", evento);
+            if (conPlausible) el.classList.add("plausible-event-name=" + evento);
+            if (!conGoatcounter && !conPlausible) {
                 el.addEventListener("click", function () {
-                    console.info("[estadísticas] clic: " + evento + " (Plausible sin configurar: ver config.js)");
+                    console.info("[estadísticas] clic: " + evento + " (estadísticas sin configurar: ver config.js)");
                 });
             }
         });
+
+        // Se carga después de marcar los enlaces: el script los toma al iniciar.
+        if (conGoatcounter) {
+            var contador = document.createElement("script");
+            contador.async = true;
+            contador.src = "https://gc.zgo.at/count.js";
+            contador.setAttribute("data-goatcounter", "https://" + goatcounter.codigo + ".goatcounter.com/count");
+            document.head.appendChild(contador);
+        }
+    }
+
+    // Total de visitas, si en GoatCounter está permitido mostrarlo en el sitio.
+    function cargarVisitas() {
+        if (!goatcounter.codigo || !goatcounter.mostrarTotal || !window.fetch) return;
+        fetch("https://" + goatcounter.codigo + ".goatcounter.com/counter/TOTAL.json")
+            .then(function (respuesta) {
+                if (!respuesta.ok) throw new Error("GoatCounter respondió " + respuesta.status);
+                return respuesta.json();
+            })
+            .then(function (datos) {
+                if (datos && datos.count) {
+                    cifras.visitas = String(datos.count);
+                    pintarCifras();
+                }
+            })
+            .catch(function () { /* queda el enlace al panel o «sin datos» */ });
     }
 
     function cifraDd(nombre) {
@@ -306,17 +334,21 @@
         if (estado) estado.textContent = mensaje(estadoCifras);
 
         if (panel) {
+            var enlacePanel = goatcounter.panelPublico || plausible.panelPublico;
             panel.textContent = "";
-            if (plausible.panelPublico) {
+            if (cifras.visitas !== null) {
+                panel.textContent = cifras.visitas;
+            } else if (enlacePanel) {
                 var enlace = document.createElement("a");
-                enlace.href = plausible.panelPublico;
+                enlace.href = enlacePanel;
                 enlace.textContent = mensaje("dinamico.panel");
                 panel.appendChild(enlace);
+            } else if (goatcounter.codigo || plausible.dominio) {
+                pintarNumero(panel, null, formato);
             } else {
                 var marca = document.createElement("span");
                 marca.className = "pendiente pendiente-en-linea";
-                marca.setAttribute("data-cuando", "luego");
-                marca.innerHTML = 'Plausible <span class="pendiente-etiqueta">pendiente</span>';
+                marca.innerHTML = 'Contador <span class="pendiente-etiqueta">pendiente</span>';
                 panel.appendChild(marca);
             }
         }
@@ -472,6 +504,7 @@
         iniciarEventos();
         aplicarIdioma(idiomaInicial());
         cargarZenodo();
+        cargarVisitas();
     }
 
     if (document.readyState === "loading") {

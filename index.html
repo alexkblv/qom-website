@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title data-t="pagina.titulo">Tecnologías de Lenguaje para Qom: QomL’aqtaqa, QomSpeech y traductor</title>
+    <title data-t="pagina.titulo">Tecnologías de Lenguaje para Qom: QomL’aqtaqa, NaSaxataq y traductor</title>
     <meta name="description"
-        content="Recursos y herramientas para la lengua qom: el corpus paralelo QomL’aqtaqa, el corpus de habla QomSpeech y un traductor qom–español en línea.">
+        content="Recursos y herramientas para la lengua qom: el corpus paralelo QomL’aqtaqa, el corpus de habla NaSaxataq y un traductor qom–español en línea.">
     <meta name="theme-color" content="#f7f3ec">
 
     <!-- Vista previa al compartir el enlace (WhatsApp, redes). Si cambia el dominio, actualizar estas dos URL. -->
@@ -23,11 +23,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400;1,500&family=Archivo:wdth,wght@100..125,400..800&display=swap">
-    <link rel="stylesheet" href="style.css?v=9">
+    <link rel="stylesheet" href="style.css?v=10">
 
-    <script src="config.js?v=3" defer></script>
-    <script src="textos.js?v=8" defer></script>
-    <script src="script.js?v=7" defer></script>
+    <script src="config.js?v=4" defer></script>
+    <script src="textos.js?v=9" defer></script>
+    <script src="script.js?v=8" defer></script>
 </head>
 
 <body>
@@ -56,11 +56,12 @@
                     <span data-t="nav.menu">Menú</span>
                 </button>
                 <ul class="menu" id="menu">
-                    <li><a href="#comunidad" data-t="nav.comunidad">Comunidad</a></li>
+                    <li><a href="#inicio" data-t="nav.inicio">Inicio</a></li>
+                    <li><a href="#lengua" data-t="nav.lengua">La lengua qom</a></li>
                     <li><a href="#recursos" data-t="nav.recursos">Recursos</a></li>
                     <li><a href="#traductor" data-t="nav.traductor">Traductor</a></li>
+                    <li><a href="#publicaciones" data-t="nav.publicaciones">Publicaciones</a></li>
                     <li><a href="#equipo" data-t="nav.equipo">Equipo</a></li>
-                    <li><a href="#citar" data-t="nav.citar">Citar</a></li>
                 </ul>
             </nav>
 
@@ -88,7 +89,7 @@
             <div class="portada-interior">
                 <div class="portada-texto">
                     <p class="portada-recursos"><span lang="tob">QomL’aqtaqa</span> <span data-t="portada.y">y</span>
-                        QomSpeech</p>
+                        <span lang="tob">NaSaxataq</span></p>
                     <h1 id="portada-titulo" data-t="portada.titulo">La lengua qom en el mundo digital</h1>
                     <p class="portada-bajada" data-t="portada.bajada">Recursos y herramientas para trabajar con texto
                         y voz</p>
@@ -97,7 +98,8 @@
                         <a class="boton boton-principal"
                             href="https://qom-translator-810093536873.us-central1.run.app" target="_blank" rel="noopener"
                             data-evento="open_translator">
-                            <span data-t="accion.traductor">Probar el traductor</span>
+                            <span data-t="accion.traductor">Probar el traductor <span class="boton-nota">(el primer uso puede
+                                    demorar 1–2 minutos)</span></span>
                             <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                                 <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" />
                             </svg>
@@ -116,8 +118,7 @@
                             <span data-t="accion.publicaciones">Publicaciones</span>
                         </a>
                     </div>
-                    <p class="portada-nota" data-t="portada.nota-traductor">El traductor se abre en otra pestaña. La
-                        primera vez puede tardar uno o dos minutos en cargar.</p>
+                    <p class="portada-nota" data-t="portada.nota-traductor">El traductor se abre en otra pestaña.</p>
                 </div>
 
                 <svg class="motivo" viewBox="0 0 640 760" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"
@@ -154,10 +155,27 @@
                     de voz. Estos recursos se complementan entre sí y buscan potenciar la presencia de las lenguas
                     indígenas en el mundo digital, apoyando el desarrollo de tecnologías lingüísticas más inclusivas.</p>
 
+                <nav class="mapa" aria-label="En esta página" data-t-attr="aria-label:mapa.titulo">
+                    <p class="mapa-titulo" data-t="mapa.titulo">En esta página</p>
+                    <ul class="mapa-lista">
+                        <li><a href="#lengua"><strong data-t="mapa.lengua">La lengua qom</strong>
+                                <span data-t="mapa.lengua-nota">Quiénes la hablan y dónde</span></a></li>
+                        <li><a href="#comunidad"><strong data-t="mapa.comunidad">Comunidad de Derqui</strong>
+                                <span data-t="mapa.comunidad-nota">El trabajo con el barrio qom</span></a></li>
+                        <li><a href="#texto"><strong lang="tob">QomL’aqtaqa</strong>
+                                <span data-t="mapa.texto-nota">Corpus de texto qom–español</span></a></li>
+                        <li><a href="#voz"><strong lang="tob">NaSaxataq</strong>
+                                <span data-t="mapa.voz-nota">Corpus de habla</span></a></li>
+                        <li><a href="#traductor"><strong data-t="mapa.traductor">Traductor</strong>
+                                <span data-t="mapa.traductor-nota">Qom ⇄ español, en línea</span></a></li>
+                        <li><a href="#publicaciones"><strong data-t="mapa.publicaciones">Publicaciones</strong>
+                                <span data-t="mapa.publicaciones-nota">Artículos, pósteres y cómo citar</span></a></li>
+                        <li><a href="#equipo"><strong data-t="mapa.equipo">Equipo</strong>
+                                <span data-t="mapa.equipo-nota">Quiénes hacemos el proyecto</span></a></li>
+                    </ul>
+                </nav>
+
                 <div class="proyecto-mas">
-                    <a class="boton boton-chico" href="#lengua">
-                        <span data-t="proyecto.mas-lengua">Ver más sobre la lengua qom</span>
-                    </a>
                     <span class="boton boton-chico pendiente pendiente-boton"
                         data-pendiente="Botón «¿Cómo ayuda la tecnología a los idiomas?»: decidir a dónde lleva"
                         data-quien="VC">
@@ -287,13 +305,37 @@
                             <li><a href="https://github.com/alexkblv/qom-mt" target="_blank" rel="noopener" data-evento="open_code"><span
                                         data-t="texto.codigo">Código del traductor en GitHub</span></a></li>
                         </ul>
+                        <div class="ejemplos">
+                            <h4 data-t="ejemplos.titulo">Ejemplos del corpus paralelo</h4>
+                            <figure class="par">
+                                <p class="par-qom" lang="tob">Aỹem ñanac da aỹem anen ca ’adqataxac, yaqto aỹem sivida’a da aỹem
+                                    ỹi, qaỹoqtegue da ñachalataxac.</p>
+                                <p class="par-es" lang="es">Yo vengo para que me des tu consejo, para que yo pueda llegar a la
+                                    edad madura, para que se alargue mi vida.</p>
+                                <figcaption data-t="ejemplos.fuente-arte-verbal"><cite>Arte verbal qom. Consejos, rogativas y
+                                        relatos</cite>, Messineo y Maidana, 2014, p. 81.</figcaption>
+                            </figure>
+                            <figure class="par">
+                                <p class="par-qom" lang="tob">Haỹem samachiguiñi cha’ayi ñauochaxaua so huaxaỹaxa…</p>
+                                <p class="par-es" lang="es">Estoy muy contento de haber tenido un amigo zorro…</p>
+                                <figcaption data-t="ejemplos.fuente-principito"><cite>El Principito</cite>, Antoine de
+                                    Saint-Exupéry.</figcaption>
+                            </figure>
+                            <figure class="par">
+                                <p class="par-qom" lang="tob">–¿Negue’t ca auet? –Aỹem seuet naiqaic.</p>
+                                <p class="par-es" lang="es">–¿Qué te duele? –Me duele la cabeza.</p>
+                                <figcaption data-t="ejemplos.fuente-salud">«Conversaciones sobre la salud», <cite>Educación
+                                        Sanitaria Intercultural</cite> / <cite lang="tob">Paxaguenaxac da qantela’a da
+                                        chalataxac ỹalexa’t da nataxac</cite>, Martínez y otros, 2013, p. 32.</figcaption>
+                            </figure>
+                        </div>
                     </div>
                 </article>
 
                 <article class="recurso" id="voz" aria-labelledby="voz-nombre">
                     <div class="recurso-cabeza">
                         <p class="recurso-tipo" data-t="voz.tipo">Corpus de habla</p>
-                        <h3 class="recurso-nombre" id="voz-nombre">QomSpeech</h3>
+                        <h3 class="recurso-nombre recurso-nombre-qom" id="voz-nombre" lang="tob">NaSaxataq</h3>
                         <p class="estado"><span class="estado-punto" aria-hidden="true"></span><span
                                 data-t="voz.estado">En preparación</span></p>
                     </div>
@@ -305,7 +347,7 @@
                             lingüística y el estudio de distintos aspectos del lenguaje hablado. Por ejemplo, este tipo
                             de tecnología podría permitir, en el futuro, que una persona hable en qom y que sus palabras
                             aparezcan escritas automáticamente en una computadora o un teléfono.</p>
-                        <div class="pendiente" data-pendiente="QomSpeech: cifras (horas, hablantes) y enlace a Zenodo" data-cuando="luego"
+                        <div class="pendiente" data-pendiente="NaSaxataq: cifras (horas, hablantes) y enlace a Zenodo" data-cuando="luego"
                             data-quien="BT, VC">
                             <p class="pendiente-etiqueta">Pendiente · BT, VC</p>
                             <p>Cuando se publique: cuántas horas y cuántos hablantes, en qué formato, y el enlace al
@@ -313,46 +355,6 @@
                         </div>
                     </div>
                 </article>
-
-                <div class="publicaciones" id="publicaciones">
-                    <h3 data-t="publicaciones.titulo">Publicaciones</h3>
-                    <ol class="referencias">
-                        <li class="referencia">
-                            <p>Cotik, V., Korablev, A., Cúneo, P. y Laciana, P. (2026).
-                                <cite><span lang="tob">QomL’aqtaqa</span>: A Qom–Spanish Parallel Corpus for Natural
-                                    Language Processing with Machine Translation Evaluation.</cite>
-                                <span data-t="publicaciones.en">En</span> Proceedings of the Sixth Workshop on NLP for
-                                Indigenous Languages of the Americas (AmericasNLP), 186–202. Association for
-                                Computational Linguistics.
-                            </p>
-                            <p class="referencia-enlaces">
-                                <a href="https://aclanthology.org/2026.americasnlp-6.17/" target="_blank" rel="noopener" data-evento="open_paper"><span
-                                        data-t="publicaciones.ver">Ver el artículo</span></a>
-                            </p>
-                        </li>
-                        <li class="referencia">
-                            <p>Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B. (2026).
-                                <cite>Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y evaluación.</cite>
-                                JAIIO, Jornadas Argentinas de Informática, 12(5), 17–23.
-                            </p>
-                            <p class="referencia-enlaces">
-                                <a href="https://revistas.unlp.edu.ar/JAIIO/article/view/22846" target="_blank" rel="noopener" data-evento="open_paper_jaiio"><span
-                                        data-t="publicaciones.ver">Ver el artículo</span></a>
-                            </p>
-                        </li>
-                        <li class="referencia">
-                            <p>Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B. (2026).
-                                <cite>Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y evaluación.</cite>
-                                <span data-t="publicaciones.poster">Póster presentado en la Segunda Escuela Sudamericana
-                                    de Procesamiento de Lenguaje Natural</span>, Buenos Aires.
-                            </p>
-                            <p class="referencia-enlaces">
-                                <a href="https://south-american-nlp-school.dc.uba.ar/posters/paola-cuneo-corpus-qom.pdf" target="_blank" rel="noopener" data-evento="open_poster"><span
-                                        data-t="publicaciones.ver-poster">Ver el póster</span></a>
-                            </p>
-                        </li>
-                    </ol>
-                </div>
 
                 <div class="mas-recursos">
                     <div class="mas-recurso">
@@ -377,11 +379,14 @@
                         utilizando los modelos de este proyecto.</p>
                     <a class="boton boton-amarillo" href="https://qom-translator-810093536873.us-central1.run.app" target="_blank" rel="noopener"
                         data-evento="open_translator">
-                        <span data-t="traductor.boton">Abrir el traductor</span>
+                        <span data-t="accion.traductor">Probar el traductor <span class="boton-nota">(el primer uso puede
+                                demorar 1–2 minutos)</span></span>
                         <svg class="flecha" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                             <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" />
                         </svg>
                     </a>
+                </div>
+                <div class="traductor-detalle">
                     <ul class="traductor-avisos">
                         <li data-t="traductor.aviso-direcciones">Funciona en las dos direcciones: de qom a español y de
                             español a qom.</li>
@@ -396,29 +401,191 @@
                         data-evento="open_code"><span data-t="traductor.codigo">Código del traductor en GitHub</span></a>
                 </div>
 
-                <div class="ejemplos">
-                    <h3 data-t="ejemplos.titulo">Ejemplos</h3>
-                    <figure class="par">
-                        <p class="par-qom" lang="tob">Aỹem ñanac da aỹem anen ca ’adqataxac, yaqto aỹem sivida’a da aỹem
-                            ỹi, qaỹoqtegue da ñachalataxac.</p>
-                        <p class="par-es" lang="es">Yo vengo para que me des tu consejo, para que yo pueda llegar a la
-                            edad madura, para que se alargue mi vida.</p>
-                        <figcaption data-t="ejemplos.fuente-arte-verbal"><cite>Arte verbal qom. Consejos, rogativas y
-                                relatos</cite>, Messineo y Maidana, 2014, p. 81.</figcaption>
-                    </figure>
-                    <figure class="par">
-                        <p class="par-qom" lang="tob">Haỹem samachiguiñi cha’ayi ñauochaxaua so huaxaỹaxa…</p>
-                        <p class="par-es" lang="es">Estoy muy contento de haber tenido un amigo zorro…</p>
-                        <figcaption data-t="ejemplos.fuente-principito"><cite>El Principito</cite>, Antoine de
-                            Saint-Exupéry.</figcaption>
-                    </figure>
-                    <figure class="par">
-                        <p class="par-qom" lang="tob">–¿Negue’t ca auet? –Aỹem seuet naiqaic.</p>
-                        <p class="par-es" lang="es">–¿Qué te duele? –Me duele la cabeza.</p>
-                        <figcaption data-t="ejemplos.fuente-salud">«Conversaciones sobre la salud», <cite>Educación
-                                Sanitaria Intercultural</cite> / <cite lang="tob">Paxaguenaxac da qantela’a da
-                                chalataxac ỹalexa’t da nataxac</cite>, Martínez y otros, 2013, p. 32.</figcaption>
-                    </figure>
+            </div>
+        </section>
+
+        <!-- ===================== PUBLICACIONES ===================== -->
+        <section class="seccion publicaciones" id="publicaciones" aria-labelledby="publicaciones-titulo">
+            <div class="interior">
+                <h2 id="publicaciones-titulo" data-t="publicaciones.titulo">Publicaciones</h2>
+                <ol class="referencias">
+                    <li class="referencia">
+                        <p>Cotik, V., Korablev, A., Cúneo, P. y Laciana, P. (2026).
+                            <cite><span lang="tob">QomL’aqtaqa</span>: A Qom–Spanish Parallel Corpus for Natural
+                                Language Processing with Machine Translation Evaluation.</cite>
+                            <span data-t="publicaciones.en">En</span> Proceedings of the Sixth Workshop on NLP for
+                            Indigenous Languages of the Americas (AmericasNLP), 186–202. Association for
+                            Computational Linguistics.
+                        </p>
+                        <p class="referencia-enlaces">
+                            <a href="https://aclanthology.org/2026.americasnlp-6.17/" target="_blank" rel="noopener" data-evento="open_paper"><span
+                                    data-t="publicaciones.ver">Ver el artículo</span></a>
+                            <a href="https://doi.org/10.18653/v1/2026.americasnlp-6.17" target="_blank" rel="noopener"
+                                data-evento="open_paper_doi">DOI</a>
+                        </p>
+                        <div class="bibtex">
+                            <div class="bibtex-barra">
+                                <button class="bibtex-abrir" type="button" aria-expanded="false" aria-controls="bibtex-codigo">
+                                    <span class="bibtex-flecha" aria-hidden="true"></span>BibTeX
+                                </button>
+                                <button class="copiar" type="button" data-copiar="bibtex-codigo">
+                                    <span data-t="citar.copiar">Copiar</span>
+                                </button>
+                            </div>
+                            <pre id="bibtex-codigo" hidden><code>@inproceedings{cotik-etal-2026-qomlaqtaqa,
+    title = "{Q}om{L}{'}aqtaqa: A {Q}om{--}{S}panish Parallel Corpus for Natural Language Processing with Machine Translation Evaluation",
+    author = "Cotik, Viviana  and
+      Korablev, Aleksei  and
+      C{\'u}neo, Paola  and
+      Laciana, Pablo",
+    booktitle = "Proceedings of the Sixth Workshop on {NLP} for Indigenous Languages of the {A}mericas ({A}mericas{NLP})",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, USA",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.americasnlp-6.17/",
+    doi = "10.18653/v1/2026.americasnlp-6.17",
+    pages = "186--202"
+}</code></pre>
+                            <p class="copiado" aria-live="polite"></p>
+                        </div>
+                        <p class="pendiente pendiente-en-linea"
+                            data-pendiente="Póster y presentación oral en AmericasNLP 2026: falta un archivo o enlace público para sumarlos debajo del artículo"
+                            data-quien="AK, VC"><span data-t="publicaciones.americasnlp-poster">Póster y presentación
+                                oral en AmericasNLP 2026</span> <span class="pendiente-etiqueta">pendiente</span></p>
+                    </li>
+                    <li class="referencia">
+                        <p>Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B. (2026).
+                            <cite>Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y evaluación.</cite>
+                            JAIIO, Jornadas Argentinas de Informática, 12(5), 17–23.
+                        </p>
+                        <p class="referencia-enlaces">
+                            <a href="https://revistas.unlp.edu.ar/JAIIO/article/view/22846" target="_blank" rel="noopener" data-evento="open_paper_jaiio"><span
+                                    data-t="publicaciones.ver">Ver el artículo</span></a>
+                        </p>
+                        <div class="bibtex">
+                            <div class="bibtex-barra">
+                                <button class="bibtex-abrir" type="button" aria-expanded="false" aria-controls="bibtex-jaiio">
+                                    <span class="bibtex-flecha" aria-hidden="true"></span>BibTeX
+                                </button>
+                                <button class="copiar" type="button" data-copiar="bibtex-jaiio">
+                                    <span data-t="citar.copiar">Copiar</span>
+                                </button>
+                            </div>
+                            <pre id="bibtex-jaiio" hidden><code>@article{jaiioEscuelaNLP2026lenguaqom,
+    title = "Lengua qom: creaci{\'o}n de un corpus de habla y de texto paralelo, aplicaciones y evaluaci{\'o}n",
+    author = "Cossio-Mercado, Christian  and
+      Cotik, Viviana  and
+      C{\'u}neo, Paola  and
+      Fern{\'a}ndez Urquiza, Macarena  and
+      Korablev, Aleksei  and
+      Tacconi, Temis  and
+      Ticona, Belu",
+    journal = "JAIIO, Jornadas Argentinas de Inform{\'a}tica",
+    volume = "12",
+    number = "5",
+    pages = "17--23",
+    year = "2026",
+    url = "https://revistas.unlp.edu.ar/JAIIO/article/view/22846"
+}</code></pre>
+                            <p class="copiado" aria-live="polite"></p>
+                        </div>
+                    </li>
+                    <li class="referencia">
+                        <p>Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B. (2026).
+                            <cite>Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y evaluación.</cite>
+                            <span data-t="publicaciones.poster">Póster presentado en la Segunda Escuela Sudamericana de
+                                Procesamiento de Lenguaje Natural</span>, Buenos Aires.
+                        </p>
+                        <p class="referencia-enlaces">
+                            <a href="https://south-american-nlp-school.dc.uba.ar/posters/paola-cuneo-corpus-qom.pdf" target="_blank" rel="noopener" data-evento="open_poster"><span
+                                    data-t="publicaciones.ver-poster">Ver el póster</span></a>
+                        </p>
+                        <div class="bibtex">
+                            <div class="bibtex-barra">
+                                <button class="bibtex-abrir" type="button" aria-expanded="false" aria-controls="bibtex-poster">
+                                    <span class="bibtex-flecha" aria-hidden="true"></span>BibTeX
+                                </button>
+                                <button class="copiar" type="button" data-copiar="bibtex-poster">
+                                    <span data-t="citar.copiar">Copiar</span>
+                                </button>
+                            </div>
+                            <pre id="bibtex-poster" hidden><code>@misc{posterEscuelaNLP2026lenguaqom,
+    title = "Lengua qom: creaci{\'o}n de un corpus de habla y de texto paralelo, aplicaciones y evaluaci{\'o}n",
+    author = "Cossio-Mercado, Christian  and
+      Cotik, Viviana  and
+      C{\'u}neo, Paola  and
+      Fern{\'a}ndez Urquiza, Macarena  and
+      Korablev, Aleksei  and
+      Tacconi, Temis  and
+      Ticona, Belu",
+    howpublished = "Poster presented at the Second South American NLP School",
+    address = "Buenos Aires, Argentina",
+    year = "2026",
+    url = "https://south-american-nlp-school.dc.uba.ar/posters/paola-cuneo-corpus-qom.pdf"
+}</code></pre>
+                            <p class="copiado" aria-live="polite"></p>
+                        </div>
+                    </li>
+                    <li class="referencia">
+                        <p>Fernández Urquiza, M. (2026).
+                            <cite>Métricas de evaluación para traducción automática qom↔español: baselines,
+                                limitaciones y una hoja de ruta.</cite>
+                            <span data-t="publicaciones.poster">Póster presentado en la Segunda Escuela Sudamericana de
+                                Procesamiento de Lenguaje Natural</span>, Buenos Aires.
+                        </p>
+                        <p class="referencia-enlaces">
+                            <a href="https://south-american-nlp-school.dc.uba.ar/posters/macarena-fernandez-urquiza.pdf" target="_blank" rel="noopener" data-evento="open_poster_metricas"><span
+                                    data-t="publicaciones.ver-poster">Ver el póster</span></a>
+                        </p>
+                        <div class="bibtex">
+                            <div class="bibtex-barra">
+                                <button class="bibtex-abrir" type="button" aria-expanded="false" aria-controls="bibtex-poster-metricas">
+                                    <span class="bibtex-flecha" aria-hidden="true"></span>BibTeX
+                                </button>
+                                <button class="copiar" type="button" data-copiar="bibtex-poster-metricas">
+                                    <span data-t="citar.copiar">Copiar</span>
+                                </button>
+                            </div>
+                            <pre id="bibtex-poster-metricas" hidden><code>@misc{fernandezurquiza2026metricasqom,
+    title = "M{\'e}tricas de evaluaci{\'o}n para traducci{\'o}n autom{\'a}tica qom-espa{\~n}ol: baselines, limitaciones y una hoja de ruta",
+    author = "Fern{\'a}ndez Urquiza, Macarena",
+    howpublished = "Poster presented at the Second South American NLP School",
+    address = "Buenos Aires, Argentina",
+    year = "2026",
+    url = "https://south-american-nlp-school.dc.uba.ar/posters/macarena-fernandez-urquiza.pdf"
+}</code></pre>
+                            <p class="copiado" aria-live="polite"></p>
+                        </div>
+                    </li>
+                </ol>
+
+                <div class="citar-datos" id="citar">
+                    <div class="citar-datos-texto">
+                        <h3 data-t="citar.titulo">Cómo citar los datos</h3>
+                        <p data-t="citar.texto">Si utilizás alguno de los recursos disponibles en este sitio, te
+                            pedimos que cites el conjunto de datos correspondiente utilizando las siguientes
+                            referencias.</p>
+                    </div>
+                    <ul class="citar-datos-lista">
+                        <li>
+                            <h4><span data-t="citar.datos-de">Datos de</span> <span lang="tob">QomL’aqtaqa</span></h4>
+                            <p>Cotik, V., Korablev, A., Cúneo, P. y Laciana, P. (2026).
+                                <cite><span lang="tob">QomL’aqtaqa</span>: Qom–Spanish Parallel Corpus</cite>
+                                [<span data-t="citar.conjunto">conjunto de datos</span>]. Zenodo.</p>
+                            <span class="pendiente pendiente-en-linea"
+                                data-pendiente="Cita de los datos de QomL’aqtaqa: DOI y enlace al registro de Zenodo, cuando se publique"
+                                data-cuando="luego" data-quien="AK, VC">DOI · Zenodo <span
+                                    class="pendiente-etiqueta">pendiente</span></span>
+                        </li>
+                        <li>
+                            <h4><span data-t="citar.datos-de">Datos de</span> <span lang="tob">NaSaxataq</span></h4>
+                            <span class="pendiente pendiente-en-linea"
+                                data-pendiente="Cita de los datos de NaSaxataq: referencia, DOI y enlace al registro de Zenodo"
+                                data-cuando="luego" data-quien="BT, VC"><span data-t="citar.referencia">Referencia</span>
+                                · DOI · Zenodo <span class="pendiente-etiqueta">pendiente</span></span>
+                        </li>
+                    </ul>
                 </div>
             </div>
         </section>
@@ -456,36 +623,32 @@
 
                 <div class="equipo-columnas">
                     <div class="equipo-grupo">
-                        <h3 data-t="equipo.miembros">Miembros del proyecto</h3>
+                        <h3 data-t="equipo.miembros">Impulso y coordinación</h3>
                         <ul class="personas">
-                            <li class="persona">
-                                <p class="persona-nombre">Viviana Cotik</p>
-                                <p class="persona-lugar">Instituto de Investigación de Ciencias de la Computación (ICC).
-                                    UBA</p>
-                                <a class="correo" data-c="cmEuYWJ1LmNkQGtpdG9jdg==">vcotik [arroba] dc.uba.ar</a>
-                            </li>
                             <li class="persona">
                                 <p class="persona-nombre">Paola Cúneo</p>
                                 <p class="persona-lugar">CONICET, Universidad de Buenos Aires. Instituto de Lingüística</p>
-                                <a class="correo" data-c="bW9jLmxpYW1nQG9lbnVjcA==">pcuneo [arroba] gmail.com</a>
+                            </li>
+                            <li class="persona">
+                                <p class="persona-nombre">Viviana Cotik</p>
+                                <p class="persona-lugar">Instituto de Investigación de Ciencias de la Computación (ICC). UBA</p>
+                                <p class="persona-lugar">Departamento de Computación. Facultad de Ciencias Exactas y Naturales. UBA</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Christian Cossio</p>
-                                <p class="persona-lugar">Departamento de Computación. Facultad de Ciencias Exactas y
-                                    Naturales. UBA</p>
-                                <a class="correo" data-c="cmEuYWJ1LmNkQG9pc3NvY2M=">ccossio [arroba] dc.uba.ar</a>
+                                <p class="persona-lugar">Departamento de Computación. Facultad de Ciencias Exactas y Naturales. UBA</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Temis Tacconi</p>
                                 <p class="persona-lugar">Instituto de Lingüística. Facultad de Filosofía y Letras. UBA</p>
-                                <a class="correo" data-c="cmEuYWJ1Lm9saWZAaW5vY2NhdGx0">tltacconi [arroba] filo.uba.ar</a>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Belu Ticona</p>
                                 <p class="persona-lugar">George Mason University</p>
-                                <a class="correo" data-c="cmEuYWJ1LmNkQGFub2NpdGI=">bticona [arroba] dc.uba.ar</a>
                             </li>
                         </ul>
+                        <p class="equipo-nota equipo-contacto"><span data-t="equipo.contacto">Contacto:</span>
+                            <span class="equipo-contacto-direccion">qlaqtaqa gmail.com</span></p>
                     </div>
 
                     <div class="equipo-grupo">
@@ -494,28 +657,43 @@
                             <li class="persona">
                                 <p class="persona-nombre">Aleksei Korablev</p>
                                 <p class="persona-lugar">Minerva University</p>
-                                <p class="persona-rol" data-t="rol.aleksei">Construcción del corpus computacional,
-                                    investigación, entrenamiento de los modelos y desarrollo del traductor</p>
-                                <a class="correo" data-c="dWRlLmF2cmVuaW0uaW51QGllc2tlbGE=">aleksei [arroba]
-                                    uni.minerva.edu</a>
+                                <p class="persona-rol" data-t="rol.aleksei">Digitalización del corpus y desarrollo del traductor automático</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Macarena Fernández Urquiza</p>
                                 <p class="persona-lugar">Facultad de Filosofía y Letras. UBA</p>
-                                <p class="persona-rol" data-t="rol.macarena">Construcción de corpus y evaluación de
-                                    traductor</p>
+                                <p class="persona-rol" data-t="rol.macarena">Evaluación de traductor automático</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Pablo Laciana</p>
-                                <p class="persona-lugar">Instituto de Investigación de Ciencias de la Computación (ICC).
-                                    UBA</p>
-                                <p class="persona-rol" data-t="rol.pablo">Construcción de corpus e implementación de
-                                    herramientas</p>
+                                <p class="persona-lugar">Instituto de Investigación de Ciencias de la Computación (ICC). UBA</p>
+                                <p class="persona-rol" data-t="rol.pablo">Paralelización del corpus y desarrollo de herramienta de alineamiento de audio y texto</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Victoria Beiras del Carril</p>
                                 <p class="persona-lugar">Instituto de Lingüística. Facultad de Filosofía y Letras. UBA</p>
                                 <p class="persona-rol" data-t="rol.victoria">Asesoramiento antropológico</p>
+                            </li>
+                            <li class="persona">
+                                <p class="persona-nombre">Cynthia Audisio</p>
+                                <p class="persona-lugar">Facultad de Filosofía y Letras. UBA</p>
+                                <p class="persona-rol" data-t="rol.anotacion">Anotación lingüística</p>
+                            </li>
+                            <li class="persona">
+                                <p class="persona-nombre">Ana Blanco</p>
+                                <p class="persona-lugar">Facultad de Filosofía y Letras. UBA</p>
+                                <p class="persona-rol" data-t="rol.anotacion">Anotación lingüística</p>
+                            </li>
+                            <li class="persona">
+                                <p class="persona-nombre">Pablo Riera</p>
+                                <p class="persona-lugar">Instituto de Investigación de Ciencias de la Computación (ICC). UBA</p>
+                                <p class="persona-lugar">Departamento de Computación. Facultad de Ciencias Exactas y Naturales. UBA</p>
+                                <p class="persona-rol" data-t="rol.asr">Reconocimiento automático del habla (ASR)</p>
+                            </li>
+                            <li class="persona">
+                                <p class="persona-nombre">Ignacio Saccomano</p>
+                                <p class="persona-lugar">Departamento de Computación. Facultad de Ciencias Exactas y Naturales. UBA</p>
+                                <p class="persona-rol" data-t="rol.asr">Reconocimiento automático del habla (ASR)</p>
                             </li>
                         </ul>
                     </div>
@@ -530,13 +708,13 @@
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Mauricio Maidana</p>
-                                <p class="persona-rol" data-t="rol.coordinacion-transcripcion">Coordinación de
-                                    grabaciones · Transcripción y traducción</p>
+                                <p class="persona-rol" data-t="rol.coordinacion-transcripcion-voz">Coordinación de
+                                    grabaciones · Transcripción y traducción · Voz</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">Héctor Castro</p>
-                                <p class="persona-rol" data-t="rol.coordinacion-transcripcion">Coordinación de
-                                    grabaciones · Transcripción y traducción</p>
+                                <p class="persona-rol" data-t="rol.coordinacion-transcripcion-voz">Coordinación de
+                                    grabaciones · Transcripción y traducción · Voz</p>
                             </li>
                             <li class="persona">
                                 <p class="persona-nombre">José Oyanguren</p>
@@ -585,19 +763,20 @@
                         <h3 data-t="equipo.instituciones">Instituciones</h3>
                         <ul class="personas">
                             <li class="persona">
-                                <p class="persona-nombre">ICC</p>
-                                <p class="persona-lugar" data-t="inst.icc">Instituto de Investigación de Ciencias de la
-                                    Computación (CONICET-UBA)</p>
+                                <p class="persona-nombre"><a href="https://il.institutos.filo.uba.ar" target="_blank" rel="noopener">IL</a></p>
+                                <p class="persona-lugar" data-t="inst.il">Instituto de Lingüística, Facultad de Filosofía y Letras (UBA)</p>
                             </li>
                             <li class="persona">
-                                <p class="persona-nombre">IL</p>
-                                <p class="persona-lugar" data-t="inst.il">Instituto de Lingüística, Facultad de
-                                    Filosofía y Letras (UBA)</p>
+                                <p class="persona-nombre"><a href="https://icc.fcen.uba.ar/" target="_blank" rel="noopener">ICC</a></p>
+                                <p class="persona-lugar" data-t="inst.icc">Instituto de Investigación de Ciencias de la Computación (CONICET-UBA)</p>
                             </li>
                             <li class="persona">
-                                <p class="persona-nombre">CONICET</p>
-                                <p class="persona-lugar" data-t="inst.conicet">Consejo Nacional de Investigaciones
-                                    Científicas y Técnicas</p>
+                                <p class="persona-nombre"><a href="https://www.dc.uba.ar/" target="_blank" rel="noopener">DC</a></p>
+                                <p class="persona-lugar" data-t="inst.dc">Departamento de Computación, Facultad de Ciencias Exactas y Naturales (UBA)</p>
+                            </li>
+                            <li class="persona">
+                                <p class="persona-nombre"><a href="https://www.conicet.gov.ar/" target="_blank" rel="noopener">CONICET</a></p>
+                                <p class="persona-lugar" data-t="inst.conicet">Consejo Nacional de Investigaciones Científicas y Técnicas</p>
                             </li>
                         </ul>
                     </div>
@@ -605,145 +784,14 @@
             </div>
         </section>
 
-        <!-- ===================== CITAR ===================== -->
-        <section class="seccion citar" id="citar" aria-labelledby="citar-titulo">
-            <div class="interior citar-interior">
-                <div class="citar-texto">
-                    <h2 id="citar-titulo" data-t="citar.titulo">Cómo citar</h2>
-                    <p data-t="citar.texto">Si usás estos recursos en tu trabajo, citá el artículo.</p>
-                    <p class="cita-texto">Cotik, V., Korablev, A., Cúneo, P. y Laciana, P. (2026). <span
-                            lang="tob">QomL’aqtaqa</span>: A Qom–Spanish Parallel Corpus for Natural Language Processing
-                        with Machine Translation Evaluation. <span data-t="publicaciones.en">En</span> <i>Proceedings of
-                            the Sixth Workshop on NLP for Indigenous Languages of the Americas (AmericasNLP)</i>,
-                        186–202. Association for Computational Linguistics.</p>
-                    <dl class="dois">
-                        <div>
-                            <dt data-t="citar.doi-articulo">DOI del artículo</dt>
-                            <dd><a href="https://doi.org/10.18653/v1/2026.americasnlp-6.17" target="_blank" rel="noopener">10.18653/v1/2026.americasnlp-6.17</a></dd>
-                        </div>
-                        <div>
-                            <dt data-t="citar.doi-datos">DOI de los datos</dt>
-                            <dd><span class="pendiente pendiente-en-linea"
-                                    data-pendiente="DOI de los datos (Zenodo), para citar el corpus" data-cuando="luego"
-                                    data-quien="AK, VC">Zenodo <span class="pendiente-etiqueta">pendiente</span></span>
-                            </dd>
-                        </div>
-                    </dl>
-                </div>
-                <div class="bibtex abierto">
-                    <div class="bibtex-barra">
-                        <span class="bibtex-titulo">BibTeX</span>
-                        <button class="copiar" type="button" data-copiar="bibtex-codigo">
-                            <span data-t="citar.copiar">Copiar</span>
-                        </button>
-                    </div>
-                    <pre id="bibtex-codigo"><code>@inproceedings{cotik-etal-2026-qomlaqtaqa,
-    title = "{Q}om{L}{'}aqtaqa: A {Q}om{--}{S}panish Parallel Corpus for Natural Language Processing with Machine Translation Evaluation",
-    author = "Cotik, Viviana  and
-      Korablev, Aleksei  and
-      C{\'u}neo, Paola  and
-      Laciana, Pablo",
-    booktitle = "Proceedings of the Sixth Workshop on {NLP} for Indigenous Languages of the {A}mericas ({A}mericas{NLP})",
-    month = jul,
-    year = "2026",
-    address = "San Diego, California, USA",
-    publisher = "Association for Computational Linguistics",
-    url = "https://aclanthology.org/2026.americasnlp-6.17/",
-    doi = "10.18653/v1/2026.americasnlp-6.17",
-    pages = "186--202"
-}</code></pre>
-                    <p class="copiado" aria-live="polite"></p>
-                </div>
-                <div class="citar-otras">
-                    <h3 data-t="citar.otras">Otras publicaciones</h3>
-                    <ul class="citar-otras-lista">
-                        <li class="cita-otra">
-                            <p class="cita-texto">Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B.
-                                (2026). Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y
-                                evaluación.
-                                <i>JAIIO, Jornadas Argentinas de Informática</i>, 12(5), 17–23.</p>
-                            <p class="cita-acciones">
-                                <a class="enlace-flecha" href="https://revistas.unlp.edu.ar/JAIIO/article/view/22846" target="_blank" rel="noopener" data-evento="open_paper_jaiio"><span
-                                        data-t="publicaciones.ver">Ver el artículo</span></a>
-                            </p>
-                            <div class="bibtex">
-                                <div class="bibtex-barra">
-                                    <button class="bibtex-abrir" type="button" aria-expanded="false" aria-controls="bibtex-jaiio">
-                                        <span class="bibtex-flecha" aria-hidden="true"></span>BibTeX
-                                    </button>
-                                    <button class="copiar" type="button" data-copiar="bibtex-jaiio">
-                                        <span data-t="citar.copiar">Copiar</span>
-                                    </button>
-                                </div>
-                                <pre id="bibtex-jaiio" hidden><code>@article{jaiioEscuelaNLP2026lenguaqom,
-    title = "Lengua qom: creaci{\'o}n de un corpus de habla y de texto paralelo, aplicaciones y evaluaci{\'o}n",
-    author = "Cossio-Mercado, Christian  and
-      Cotik, Viviana  and
-      C{\'u}neo, Paola  and
-      Fern{\'a}ndez Urquiza, Macarena  and
-      Korablev, Aleksei  and
-      Tacconi, Temis  and
-      Ticona, Belu",
-    journal = "JAIIO, Jornadas Argentinas de Inform{\'a}tica",
-    volume = "12",
-    number = "5",
-    pages = "17--23",
-    year = "2026",
-    url = "https://revistas.unlp.edu.ar/JAIIO/article/view/22846"
-}</code></pre>
-                                <p class="copiado" aria-live="polite"></p>
-                            </div>
-                        </li>
-                        <li class="cita-otra">
-                            <p class="cita-texto">Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B.
-                                (2026). Lengua qom: creación de un corpus de habla y de texto paralelo, aplicaciones y
-                                evaluación.
-                                <span data-t="citar.poster">Póster presentado en la <i>Segunda Escuela Sudamericana de
-                                    Procesamiento de Lenguaje Natural</i></span>, Buenos Aires.</p>
-                            <p class="cita-acciones">
-                                <a class="enlace-flecha" href="https://south-american-nlp-school.dc.uba.ar/posters/paola-cuneo-corpus-qom.pdf" target="_blank" rel="noopener" data-evento="open_poster"><span
-                                        data-t="publicaciones.ver-poster">Ver el póster</span></a>
-                            </p>
-                            <div class="bibtex">
-                                <div class="bibtex-barra">
-                                    <button class="bibtex-abrir" type="button" aria-expanded="false" aria-controls="bibtex-poster">
-                                        <span class="bibtex-flecha" aria-hidden="true"></span>BibTeX
-                                    </button>
-                                    <button class="copiar" type="button" data-copiar="bibtex-poster">
-                                        <span data-t="citar.copiar">Copiar</span>
-                                    </button>
-                                </div>
-                                <pre id="bibtex-poster" hidden><code>@misc{posterEscuelaNLP2026lenguaqom,
-    title = "Lengua qom: creaci{\'o}n de un corpus de habla y de texto paralelo, aplicaciones y evaluaci{\'o}n",
-    author = "Cossio-Mercado, Christian  and
-      Cotik, Viviana  and
-      C{\'u}neo, Paola  and
-      Fern{\'a}ndez Urquiza, Macarena  and
-      Korablev, Aleksei  and
-      Tacconi, Temis  and
-      Ticona, Belu",
-    howpublished = "Poster presented at the Second South American NLP School",
-    address = "Buenos Aires, Argentina",
-    year = "2026",
-    url = "https://south-american-nlp-school.dc.uba.ar/posters/paola-cuneo-corpus-qom.pdf"
-}</code></pre>
-                                <p class="copiado" aria-live="polite"></p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <!-- ===================== AGRADECIMIENTOS ===================== -->
-        <section class="seccion agradecimientos" id="agradecimientos" aria-labelledby="agradecimientos-titulo">
+        <!-- ===================== FINANCIAMIENTO ===================== -->
+        <section class="seccion financiamiento" id="financiamiento" aria-labelledby="financiamiento-titulo">
             <div class="interior">
-                <h2 id="agradecimientos-titulo" data-t="agradecimientos.titulo">Agradecimientos</h2>
-                <div class="agradecimientos-texto">
-                    <p data-t="agradecimientos.trabajo">Este trabajo fue apoyado por Lacuna Fund, el Instituto de
-                        Lingüística (UBA), el ICC (CONICET-UBA) y el Departamento de Computación (UBA).</p>
-                    <p data-t="agradecimientos.datos">Los conjuntos de datos se crearon con el apoyo de Lacuna Fund,
-                        Google.org, el Instituto de Lingüística (UBA) y el ICC (CONICET-UBA).</p>
+                <h2 id="financiamiento-titulo" data-t="financiamiento.titulo">Financiamiento</h2>
+                <div class="financiamiento-texto">
+                    <p data-t="financiamiento.trabajo">Este trabajo fue financiado por Lacuna Fund.</p>
+                    <p data-t="financiamiento.datos">Los conjuntos de datos se crearon con el apoyo de Lacuna Fund
+                        y Google.org.</p>
                 </div>
                 <ul class="logos">
                     <li>
@@ -755,16 +803,6 @@
                         <span class="logo-placa"><img src="assets/Google_2015_logo.svg" alt="" width="272" height="92"
                                 loading="lazy"></span>
                         <span>Google.org</span>
-                    </li>
-                    <li>
-                        <span class="logo-placa"><img src="assets/logo-ICC.png" alt="" width="358" height="199"
-                                loading="lazy"></span>
-                        <span>ICC (CONICET-UBA)</span>
-                    </li>
-                    <li>
-                        <span class="logo-placa"><img src="assets/logo-IL.png" alt="" width="536" height="308"
-                                loading="lazy"></span>
-                        <span>IL (UBA)</span>
                     </li>
                 </ul>
             </div>
@@ -806,9 +844,9 @@
         <li class="pendiente" data-pendiente="Nombre del sitio: confirmar «Tecnologías de Lenguaje para Qom»"
             data-quien="VC"></li>
         <li class="pendiente"
-            data-pendiente="Estadísticas del sitio: abrir la cuenta (Plausible u otra) y completar config.js" data-cuando="luego"
+            data-pendiente="Visitas al sitio: abrir la cuenta de GoatCounter (gratuita) y poner su código en config.js"
             data-quien="VC, AK"></li>
-        <li class="pendiente" data-pendiente="Dominio propio (lenguaqom.com.ar): configurarlo en GitHub Pages"
+        <li class="pendiente" data-pendiente="Dominio propio (lenguaqom.com.ar): todavía no tiene DNS; apuntarlo a GitHub Pages y configurarlo en el repositorio"
             data-quien="PC"></li>
         <li class="pendiente"
             data-pendiente="Equipo: ¿otro nombre para el grupo «Hablantes y traductores»? A Paola no la convence"
@@ -819,7 +857,7 @@
     </ul>
 
     <noscript>
-        <p class="sin-js">Sin JavaScript se ve la versión en español y los correos aparecen escritos con [arroba].</p>
+        <p class="sin-js">Sin JavaScript se ve la versión en español y el correo de contacto aparece escrito con [arroba].</p>
     </noscript>
 </body>
 

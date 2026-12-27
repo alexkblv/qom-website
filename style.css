@@ -263,6 +263,12 @@ body [lang="tob"]:not(button) {
     padding: 0.55rem 1rem;
 }
 
+/* Aclaración dentro de un botón, por ejemplo «(el primer uso puede demorar 1–2 minutos)». */
+.boton-nota {
+    font-weight: 500;
+    white-space: nowrap;
+}
+
 /* ---------- Pendientes (contenido que falta) ---------- */
 
 .pendiente {
@@ -491,6 +497,7 @@ body [lang="tob"]:not(button) {
 
 .menu a {
     display: inline-block;
+    white-space: nowrap;
     padding-block: 0.5rem;
     color: var(--tinta-2);
     font-size: var(--t-sm);
@@ -772,6 +779,65 @@ body [lang="tob"]:not(button) {
     gap: 0.75rem;
 }
 
+/* Mapa del sitio: un botón por cada parte de la página. */
+.mapa-titulo {
+    margin-bottom: 0.85rem;
+    font-size: var(--t-sm);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--tinta-2);
+}
+
+.mapa-lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr));
+    gap: 0.75rem;
+}
+
+.mapa-lista a {
+    display: grid;
+    align-content: start;
+    gap: 0.25rem;
+    height: 100%;
+    min-height: 4.75rem;
+    padding: 0.8rem 1rem 0.9rem;
+    border: 1px solid var(--linea);
+    border-top: 3px solid var(--azul);
+    border-radius: 3px;
+    background: var(--papel-2);
+    color: var(--tinta);
+    line-height: 1.3;
+    text-decoration: none;
+    transition: background-color 0.25s var(--salida), color 0.25s var(--salida), border-color 0.25s var(--salida);
+}
+
+.mapa-lista strong {
+    font-weight: 700;
+}
+
+.mapa-lista strong[lang="tob"] {
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.15em;
+    line-height: 1.13;
+}
+
+.mapa-lista span {
+    font-size: var(--t-sm);
+    color: var(--tinta-2);
+}
+
+.mapa-lista a:hover {
+    background: var(--azul);
+    border-color: var(--azul);
+    color: var(--sobre-azul);
+}
+
+.mapa-lista a:hover span {
+    color: var(--sobre-azul-2);
+}
+
 .lengua,
 .comunidad {
     margin-top: clamp(1.5rem, 1rem + 2vw, 3rem);
@@ -946,20 +1012,27 @@ body [lang="tob"]:not(button) {
 }
 
 .publicaciones {
-    padding-block: clamp(2rem, 1.5rem + 2vw, 3rem);
-    border-top: 2px solid var(--azul);
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 1.5rem 3rem;
+    border-top: 1px solid var(--linea);
 }
 
 .referencias {
     display: grid;
-    gap: 1.75rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem 3rem;
+    align-items: start;
 }
 
 .referencia {
+    min-width: 0;
     max-width: 66ch;
+}
+
+.referencia .bibtex {
+    margin-top: 0.5rem;
+}
+
+.referencia>.pendiente {
+    margin-top: 0.85rem;
 }
 
 .referencia cite {
@@ -978,6 +1051,53 @@ body [lang="tob"]:not(button) {
     margin-top: 0.4rem;
     font-weight: 600;
     font-size: var(--t-sm);
+}
+
+/* Cómo citar los datos, debajo de las publicaciones. */
+.citar-datos {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 1.5rem 3rem;
+    align-items: start;
+    margin-top: clamp(2.5rem, 2rem + 2vw, 4rem);
+    padding-top: clamp(2rem, 1.5rem + 2vw, 3rem);
+    border-top: 2px solid var(--azul);
+}
+
+.citar-datos-texto {
+    display: grid;
+    gap: 0.85rem;
+    max-width: 46ch;
+}
+
+.citar-datos-texto p {
+    color: var(--tinta-2);
+}
+
+.citar-datos-lista {
+    display: grid;
+    gap: 1.75rem;
+    max-width: 66ch;
+}
+
+.citar-datos-lista li {
+    display: grid;
+    gap: 0.4rem;
+    justify-items: start;
+}
+
+.citar-datos-lista h4 {
+    font-size: 1.05rem;
+}
+
+.citar-datos-lista cite {
+    font-style: normal;
+    font-weight: 600;
+}
+
+.citar-datos-lista [lang="tob"] {
+    font-style: italic;
+    font-size: 1.12em;
 }
 
 /* ---------- Traductor ---------- */
@@ -1015,13 +1135,20 @@ body [lang="tob"]:not(button) {
     margin-bottom: 2rem;
 }
 
+.traductor .boton-amarillo {
+    padding-block: 0.8rem;
+}
+
 .traductor-codigo {
     margin-top: 1.25rem;
     color: var(--amarillo);
 }
 
+.traductor-detalle {
+    padding-top: 0.5rem;
+}
+
 .traductor-avisos {
-    margin-top: 2rem;
     display: grid;
     gap: 0.6rem;
     color: var(--sobre-azul-2);
@@ -1046,24 +1173,27 @@ body [lang="tob"]:not(button) {
 
 .ejemplos {
     display: grid;
-    gap: 1.25rem;
+    gap: 1rem;
+    margin-top: 0.75rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--linea);
 }
 
-.ejemplos h3 {
-    font-size: 1.25rem;
+.ejemplos h4 {
+    font-size: 1.05rem;
 }
 
 .par {
-    margin-top: 0.75rem;
-    padding: 1rem 1.25rem;
-    background: var(--papel);
-    border-radius: 3px;
+    padding: 0.9rem 1.15rem;
+    background: var(--papel-2);
+    border-left: 3px solid var(--verde);
+    border-radius: 0 3px 3px 0;
     display: grid;
     gap: 0.35rem;
 }
 
 .par-qom {
-    font-size: 1.6rem;
+    font-size: 1.35rem;
     font-style: italic;
     line-height: 1.25;
     color: var(--tinta);
@@ -1209,6 +1339,17 @@ body [lang="tob"]:not(button) {
     color: var(--tinta-2);
 }
 
+.equipo-contacto-direccion {
+    font-weight: 600;
+    color: var(--tinta);
+}
+
+.persona-nombre a {
+    color: inherit;
+    text-decoration-color: var(--verde);
+    text-underline-offset: 0.15em;
+}
+
 .equipo-grupo .pendiente-en-linea {
     margin-top: 0.75rem;
 }
@@ -1221,38 +1362,7 @@ body [lang="tob"]:not(button) {
     overflow-wrap: anywhere;
 }
 
-/* ---------- Citar ---------- */
-
-.citar {
-    border-top: 1px solid var(--linea);
-}
-
-.citar-interior {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 2rem 3rem;
-    align-items: start;
-}
-
-.citar h2 {
-    margin-bottom: 1.25rem;
-}
-
-.dois {
-    display: grid;
-    gap: 1rem;
-    margin-top: 1.75rem;
-}
-
-.dois dt {
-    font-size: var(--t-sm);
-    color: var(--tinta-2);
-}
-
-.dois dd {
-    font-weight: 600;
-    overflow-wrap: anywhere;
-}
+/* ---------- BibTeX ---------- */
 
 .bibtex {
     min-width: 0;
@@ -1360,44 +1470,13 @@ body [lang="tob"]:not(button) {
     padding-bottom: 1rem;
 }
 
-.citar-otras {
-    grid-column: 1 / -1;
-}
+/* ---------- Financiamiento ---------- */
 
-.citar-otras h3 {
-    font-size: 1.05rem;
-    font-weight: 700;
-    font-stretch: 100%;
-    letter-spacing: 0;
-    padding-bottom: 0.6rem;
-    margin-bottom: 1.25rem;
-    border-bottom: 2px solid var(--azul);
-}
-
-.citar-otras-lista {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 2rem 3rem;
-    align-items: start;
-}
-
-.cita-otra .cita-texto {
-    margin-top: 0;
-}
-
-.cita-acciones {
-    margin-block: 0.4rem 0.75rem;
-    font-size: var(--t-sm);
-    font-weight: 600;
-}
-
-/* ---------- Agradecimientos ---------- */
-
-.agradecimientos {
+.financiamiento {
     background: var(--papel-2);
 }
 
-.agradecimientos-texto {
+.financiamiento-texto {
     display: grid;
     gap: 0.75rem;
     max-width: 64ch;
@@ -1525,9 +1604,9 @@ body [lang="tob"]:not(button) {
     vertical-align: middle;
 }
 
-/* ---------- Pantallas medianas ---------- */
+/* ---------- Menú plegado: cuando los seis enlaces ya no entran en una línea ---------- */
 
-@media (max-width: 60rem) {
+@media (max-width: 72rem) {
     .menu-boton {
         display: inline-flex;
     }
@@ -1564,17 +1643,24 @@ body [lang="tob"]:not(button) {
     .cabecera-interior {
         gap: 0.5rem 1rem;
     }
+}
 
+/* ---------- Pantallas medianas ---------- */
+
+@media (max-width: 60rem) {
     .recurso,
-    .publicaciones,
+    .referencias,
+    .citar-datos,
     .lengua,
     .comunidad,
     .traductor-interior,
     .uso-interior,
-    .citar-interior,
-    .citar-otras-lista,
     .pie-interior {
         grid-template-columns: minmax(0, 1fr);
+    }
+
+    .traductor-detalle {
+        padding-top: 0;
     }
 
     .cifras-estado {
@@ -1666,6 +1752,19 @@ body [lang="tob"]:not(button) {
         grid-template-columns: minmax(0, 1fr);
     }
 
+    .boton-nota {
+        white-space: normal;
+    }
+
+    .mapa-lista {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.6rem;
+    }
+
+    .mapa-lista a {
+        padding: 0.7rem 0.8rem 0.8rem;
+    }
+
     .logos {
         gap: 1rem;
     }
@@ -1679,11 +1778,4 @@ body [lang="tob"]:not(button) {
     .logo-placa img {
         max-height: 2.6rem;
     }
-}
-
-.cita-texto {
-    margin-top: 1rem;
-    max-width: 60ch;
-    font-size: var(--t-sm);
-    color: var(--tinta-2);
 }

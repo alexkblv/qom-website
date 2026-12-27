@@ -1,7 +1,7 @@
 # Tecnologías de Lenguaje para Qom: sitio web
 
-Sitio del proyecto: los corpus QomL’aqtaqa (texto) y QomSpeech (habla), el traductor
-qom–español en línea, el equipo y cómo citar. Es una página estática (HTML, CSS y
+Sitio del proyecto: los corpus QomL’aqtaqa (texto) y NaSaxataq (habla), el traductor
+qom–español en línea, las publicaciones y el equipo. Es una página estática (HTML, CSS y
 JavaScript, sin herramientas de compilación) publicada con GitHub Pages.
 
 ## Qué hay en cada archivo
@@ -10,7 +10,7 @@ JavaScript, sin herramientas de compilación) publicada con GitHub Pages.
 |---|---|
 | `index.html` | La página y todos los textos en español |
 | `textos.js` | Los mismos textos en inglés y en qom |
-| `config.js` | Estadísticas (Plausible) y registros de Zenodo |
+| `config.js` | Contador de visitas (GoatCounter o Plausible) y registros de Zenodo |
 | `style.css` | El diseño |
 | `script.js` | Idiomas, menú, correos, estadísticas y lista de pendientes |
 | `assets/` | Logos, ícono de la pestaña e imagen para compartir el enlace |
@@ -63,8 +63,10 @@ Copiar un bloque `<li class="persona">` de la sección Equipo y cambiar nombre, 
 trabajo y rol. Si el rol se traduce, darle una clave nueva (`data-t="rol.nombre"`) y
 agregarla en `textos.js`.
 
-Los correos van codificados para que no los junten los robots que mandan spam. Para
-codificar uno, abrir el sitio, abrir la consola del navegador (F12) y escribir:
+El equipo tiene un solo contacto, escrito sin arroba (`qlaqtaqa gmail.com`) al final del
+grupo «Impulso y coordinación». El correo del pie sí va codificado, para que no lo junten
+los robots que mandan spam. Para codificar otro, abrir el sitio, abrir la consola del
+navegador (F12) y escribir:
 
 ```js
 btoa("nombre@ejemplo.com".split("").reverse().join(""))
@@ -73,20 +75,28 @@ btoa("nombre@ejemplo.com".split("").reverse().join(""))
 El resultado va en `data-c="..."`. Dentro del enlace se deja la dirección escrita con
 `[arroba]`, que es lo que ve quien navega sin JavaScript.
 
+### Agregar una publicación
+
+Copiar un bloque `<li class="referencia">` de la sección Publicaciones. Cada uno lleva la
+referencia, sus enlaces y una barra «BibTeX» que se abre y se cierra, con un botón
+«Copiar». El `id` del `<pre>` tiene que ser único y repetirse en `aria-controls` y en
+`data-copiar`.
+
 ### Estadísticas de visitas, clics y descargas
 
-**Visitas y clics.** El sitio está preparado para [Plausible](https://plausible.io), que no
-usa cookies (es un servicio pago). Para activarlo:
+**Visitas y clics.** El sitio está preparado para [GoatCounter](https://www.goatcounter.com),
+que es gratuito y no usa cookies ni guarda datos personales. Para activarlo:
 
-1. Crear el sitio en Plausible con el dominio definitivo.
-2. Poner ese dominio en `config.js`, en `plausible.dominio`.
-3. En Plausible, crear objetivos de tipo *custom event* con estos nombres:
-   `open_translator`, `download_dataset`, `open_code` y `open_paper`.
-4. Opcional: activar el panel público y pegar su enlace en `plausible.panelPublico`. Así
-   aparece en la sección «Uso».
+1. Abrir una cuenta en goatcounter.com y elegir un código (por ejemplo `lenguaqom`).
+2. Poner ese código en `config.js`, en `goatcounter.codigo`.
+3. Opcional: para mostrar el total de visitas en la sección «Uso», activar en GoatCounter
+   *Settings → Allow adding visitor counts on your website* y poner
+   `goatcounter.mostrarTotal: true`.
 
-Los enlaces que cuentan clics tienen `data-evento="..."`. Mientras Plausible no esté
-configurado, cada clic se anota en la consola del navegador, para probar que funcionan.
+Los enlaces que cuentan clics tienen `data-evento="..."` (`open_translator`, `open_code`,
+`open_paper` y otros); en GoatCounter aparecen como eventos con ese nombre. Mientras no
+haya un contador configurado, cada clic se anota en la consola del navegador, para probar
+que funcionan. `config.js` también acepta [Plausible](https://plausible.io), que es pago.
 
 **Descargas y vistas de Zenodo.** Poner los números de los registros publicados en
 `config.js`, en `zenodo.registros` (por ejemplo `[12345678, 12345679]`). La sección «Uso»
