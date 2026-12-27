@@ -278,21 +278,39 @@
         }
     }
 
-    // Total de visitas, si en GoatCounter está permitido mostrarlo en el sitio.
+    // Total de visitas. Primero se lee el total guardado en el sitio (visitas.json, que una
+    // tarea programada de GitHub actualiza una vez por día): así se ve también cuando un
+    // bloqueador de publicidad corta el pedido a GoatCounter. Si ese pedido funciona, se usa
+    // su total, que es más reciente.
     function cargarVisitas() {
         if (!goatcounter.codigo || !goatcounter.mostrarTotal || !window.fetch) return;
-        fetch("https://" + goatcounter.codigo + ".goatcounter.com/counter/TOTAL.json")
-            .then(function (respuesta) {
-                if (!respuesta.ok) throw new Error("GoatCounter respondió " + respuesta.status);
-                return respuesta.json();
-            })
+        var enVivo = false;
+
+        function leerTotal(respuesta) {
+            if (!respuesta.ok) throw new Error("respondió " + respuesta.status);
+            return respuesta.json();
+        }
+
+        fetch("visitas.json", { cache: "no-cache" })
+            .then(leerTotal)
             .then(function (datos) {
-                if (datos && datos.count) {
+                if (!enVivo && datos && datos.count) {
                     cifras.visitas = String(datos.count);
                     pintarCifras();
                 }
             })
-            .catch(function () { /* queda el enlace al panel o «sin datos» */ });
+            .catch(function () { /* todavía no hay total guardado */ });
+
+        fetch("https://" + goatcounter.codigo + ".goatcounter.com/counter/TOTAL.json")
+            .then(leerTotal)
+            .then(function (datos) {
+                if (datos && datos.count) {
+                    enVivo = true;
+                    cifras.visitas = String(datos.count);
+                    pintarCifras();
+                }
+            })
+            .catch(function () { /* queda el total guardado, el enlace al panel o «sin datos» */ });
     }
 
     function cifraDd(nombre) {

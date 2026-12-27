@@ -1,0 +1,63 @@
+# Guarda en el sitio el total de visitas que publica GoatCounter (visitas.json).
+# La página lee ese archivo, así el total se ve aunque un bloqueador de publicidad
+# corte el pedido directo a GoatCounter. Corre una vez por día y también a mano,
+# desde la pestaña Actions.
+name: Actualizar el total de visitas
+
+on:
+  schedule:
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitas
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pedir el total a GoatCounter
+        run: |
+          set -euo pipefail
+          codigo=$(sed -nE 's/^[[:space:]]*codigo:[[:space:]]*"([^"]+)".*/\1/p' config.js | head -n 1)
+          if [ -z "$codigo" ]; then
+            echo "config.js no tiene el código de GoatCounter: no hay nada que actualizar."
+            exit 0
+          fi
+          curl --fail --silent --show-error --retry 3 --max-time 30 \
+            "https://${codigo}.goatcounter.com/counter/TOTAL.json" --output "$RUNNER_TEMP/total.json"
+          python3 - "$RUNNER_TEMP/total.json" <<'PY'
+          import datetime, json, pathlib, re, sys
+
+          total = str(json.load(open(sys.argv[1], encoding="utf-8"))["count"]).strip()
+          if not re.fullmatch(r"\d[\d\s.,]*", total):
+              sys.exit("GoatCounter devolvió un total que no es un número: " + repr(total))
+
+          archivo = pathlib.Path("visitas.json")
+          anterior = json.loads(archivo.read_text(encoding="utf-8")).get("count") if archivo.exists() else None
+          if total == anterior:
+              print("El total no cambió:", total)
+          else:
+              hoy = datetime.date.today().isoformat()
+              archivo.write_text(json.dumps({"count": total, "actualizado": hoy}, ensure_ascii=False) + "\n", encoding="utf-8")
+              print("Total nuevo:", total)
+          PY
+
+      - name: Guardar el cambio
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- visitas.json; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add visitas.json
+          git commit -m "Actualizar el total de visitas"
+          git push

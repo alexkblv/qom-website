@@ -13,6 +13,7 @@ JavaScript, sin herramientas de compilación) publicada con GitHub Pages.
 | `config.js` | Contador de visitas (GoatCounter o Plausible) y registros de Zenodo |
 | `style.css` | El diseño |
 | `script.js` | Idiomas, menú, correos y estadísticas |
+| `visitas.json` | El total de visitas guardado. Lo actualiza GitHub una vez por día; no hace falta editarlo |
 | `assets/` | Logos, ícono de la pestaña e imagen para compartir el enlace |
 
 Todo se puede editar desde la web de GitHub: abrir el archivo, tocar el lápiz, cambiar y
@@ -86,6 +87,13 @@ que es gratuito y no usa cookies ni guarda datos personales. Para activarlo:
 3. Opcional: para mostrar el total de visitas en la sección «Uso», activar en GoatCounter
    *Settings → Allow adding visitor counts on your website* y poner
    `goatcounter.mostrarTotal: true`.
+
+El total se guarda además en `visitas.json`. Una tarea programada de GitHub
+(`.github/workflows/visitas.yml`) le pide el total a GoatCounter una vez por día y, si cambió,
+actualiza ese archivo. La página lee primero el archivo, así el total se ve aunque un
+bloqueador de publicidad corte el pedido a GoatCounter. La tarea también se puede correr a
+mano desde la pestaña *Actions* del repositorio. Si el sitio se publica desde otro
+repositorio, ahí también tiene que estar activado *Actions*.
 
 Los enlaces que cuentan clics tienen `data-evento="..."` (`open_translator`, `open_code`,
 `open_paper` y otros); en GoatCounter aparecen como eventos con ese nombre. Mientras no
