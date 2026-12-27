@@ -13,11 +13,11 @@ window.CONFIG = {
     goatcounter: {
         // Código elegido al abrir la cuenta: lo que va antes de ".goatcounter.com".
         // Por ejemplo, "lenguaqom" si el panel queda en https://lenguaqom.goatcounter.com
-        codigo: "",
+        codigo: "lenguaqom",
 
         // Poner true para mostrar el total de visitas en la sección «Uso». Antes hay que
         // activar «Allow adding visitor counts on your website» en los ajustes de GoatCounter.
-        mostrarTotal: false,
+        mostrarTotal: true,
 
         // Enlace al panel, si se lo hace público en los ajustes (opcional).
         panelPublico: ""
