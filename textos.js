@@ -111,6 +111,10 @@ window.TEXTOS = {
         en: "A speech corpus: a collection of voice recordings in Qom, each with its written transcription. It can be used to build technologies that recognize spoken Qom and turn it into text automatically (automatic speech recognition), and to study different aspects of spoken language. For example, this kind of technology could one day let someone speak in Qom and see their words written on a computer or a phone.",
         qom: ""
     },
+    "voz.cifras": {
+        en: "<strong>~5</strong> hours of high-quality speech recordings, of which <strong>100</strong> minutes are transcribed in Qom and translated into Spanish.",
+        qom: ""
+    },
 
     "modelos.titulo": { en: "Translation models", qom: "" },
     "modelos.texto": { en: "The models are on Hugging Face and are private for now. The online translator uses them, so anyone can try them there without access to the models.", qom: "" },
