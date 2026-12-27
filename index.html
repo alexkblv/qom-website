@@ -23,10 +23,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400;1,500&family=Archivo:wdth,wght@100..125,400..800&display=swap">
-    <link rel="stylesheet" href="style.css?v=10">
+    <link rel="stylesheet" href="style.css?v=11">
 
     <script src="config.js?v=4" defer></script>
-    <script src="textos.js?v=9" defer></script>
+    <script src="textos.js?v=10" defer></script>
     <script src="script.js?v=8" defer></script>
 </head>
 
@@ -155,23 +155,20 @@
                     de voz. Estos recursos se complementan entre sí y buscan potenciar la presencia de las lenguas
                     indígenas en el mundo digital, apoyando el desarrollo de tecnologías lingüísticas más inclusivas.</p>
 
-                <nav class="mapa" aria-label="En esta página" data-t-attr="aria-label:mapa.titulo">
-                    <p class="mapa-titulo" data-t="mapa.titulo">En esta página</p>
+                <nav class="mapa" aria-label="Explorá el sitio" data-t-attr="aria-label:mapa.titulo">
+                    <p class="mapa-titulo" data-t="mapa.titulo">Explorá el sitio</p>
                     <ul class="mapa-lista">
-                        <li><a href="#lengua"><strong data-t="mapa.lengua">La lengua qom</strong>
-                                <span data-t="mapa.lengua-nota">Quiénes la hablan y dónde</span></a></li>
-                        <li><a href="#comunidad"><strong data-t="mapa.comunidad">Comunidad de Derqui</strong>
-                                <span data-t="mapa.comunidad-nota">El trabajo con el barrio qom</span></a></li>
-                        <li><a href="#texto"><strong lang="tob">QomL’aqtaqa</strong>
-                                <span data-t="mapa.texto-nota">Corpus de texto qom–español</span></a></li>
-                        <li><a href="#voz"><strong lang="tob">NaSaxataq</strong>
-                                <span data-t="mapa.voz-nota">Corpus de habla</span></a></li>
+                        <li><a href="#lengua"><strong data-t="mapa.lengua">La lengua y la comunidad</strong>
+                                <span data-t="mapa.lengua-nota">Conocé el qom y el trabajo con la comunidad.</span></a></li>
+                        <li><a href="#recursos"><strong data-t="mapa.recursos">Recursos</strong>
+                                <span data-t="mapa.recursos-nota"><span lang="tob">QomL’aqtaqa</span> y <span
+                                        lang="tob">NaSaxataq</span>.</span></a></li>
                         <li><a href="#traductor"><strong data-t="mapa.traductor">Traductor</strong>
-                                <span data-t="mapa.traductor-nota">Qom ⇄ español, en línea</span></a></li>
-                        <li><a href="#publicaciones"><strong data-t="mapa.publicaciones">Publicaciones</strong>
-                                <span data-t="mapa.publicaciones-nota">Artículos, pósteres y cómo citar</span></a></li>
+                                <span data-t="mapa.traductor-nota">Probá la herramienta.</span></a></li>
+                        <li><a href="#publicaciones"><strong data-t="mapa.publicaciones">Publicaciones y cómo citar</strong>
+                                <span data-t="mapa.publicaciones-nota">Artículos, pósteres y referencias.</span></a></li>
                         <li><a href="#equipo"><strong data-t="mapa.equipo">Equipo</strong>
-                                <span data-t="mapa.equipo-nota">Quiénes hacemos el proyecto</span></a></li>
+                                <span data-t="mapa.equipo-nota">Investigadores y colaboradores.</span></a></li>
                     </ul>
                 </nav>
 
@@ -449,10 +446,15 @@
 }</code></pre>
                             <p class="copiado" aria-live="polite"></p>
                         </div>
-                        <p class="pendiente pendiente-en-linea"
-                            data-pendiente="Póster y presentación oral en AmericasNLP 2026: falta un archivo o enlace público para sumarlos debajo del artículo"
-                            data-quien="AK, VC"><span data-t="publicaciones.americasnlp-poster">Póster y presentación
-                                oral en AmericasNLP 2026</span> <span class="pendiente-etiqueta">pendiente</span></p>
+                        <p class="referencia-enlaces referencia-extras">
+                            <a href="https://drive.google.com/file/d/1ZBp0UmhHuN0nLXaGve_SzquxFM9jVmSL/view" target="_blank" rel="noopener"
+                                data-evento="open_talk_video"><span data-t="publicaciones.americasnlp-video">Presentación
+                                    oral en AmericasNLP 2026 (video)</span></a>
+                            <span class="pendiente pendiente-en-linea"
+                                data-pendiente="Póster de AmericasNLP 2026: el archivo de Drive es privado; falta compartirlo con «cualquier persona con el enlace» (mejor en PDF)"
+                                data-quien="VC"><span data-t="publicaciones.americasnlp-poster">Póster de AmericasNLP
+                                    2026</span> <span class="pendiente-etiqueta">pendiente</span></span>
+                        </p>
                     </li>
                     <li class="referencia">
                         <p>Cossio-Mercado, C., Cotik, V., Cúneo, P., Fernández Urquiza, M., Korablev, A., Tacconi, T. y Ticona, B. (2026).
@@ -648,7 +650,7 @@
                             </li>
                         </ul>
                         <p class="equipo-nota equipo-contacto"><span data-t="equipo.contacto">Contacto:</span>
-                            <span class="equipo-contacto-direccion">qlaqtaqa gmail.com</span></p>
+                            <a class="correo" data-c="bW9jLmxpYW1nQGFxYXRxYWxx">qlaqtaqa [arroba] gmail.com</a></p>
                     </div>
 
                     <div class="equipo-grupo">
@@ -857,7 +859,7 @@
     </ul>
 
     <noscript>
-        <p class="sin-js">Sin JavaScript se ve la versión en español y el correo de contacto aparece escrito con [arroba].</p>
+        <p class="sin-js">Sin JavaScript se ve la versión en español y los correos aparecen escritos con [arroba].</p>
     </noscript>
 </body>
 
