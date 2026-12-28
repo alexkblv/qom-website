@@ -89,7 +89,7 @@ que es gratuito y no usa cookies ni guarda datos personales. Para activarlo:
    `goatcounter.mostrarTotal: true`.
 
 El total se guarda además en `visitas.json`. Una tarea programada de GitHub
-(`.github/workflows/visitas.yml`) le pide el total a GoatCounter una vez por día y, si cambió,
+(`.github/workflows/visitas.yml`) le pide el total a GoatCounter una vez por día, a la medianoche de Buenos Aires, y, si cambió,
 actualiza ese archivo. La página lee primero el archivo, así el total se ve aunque un
 bloqueador de publicidad corte el pedido a GoatCounter. La tarea también se puede correr a
 mano desde la pestaña *Actions* del repositorio. Si el sitio se publica desde otro

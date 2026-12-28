@@ -1,12 +1,13 @@
 # Guarda en el sitio el total de visitas que publica GoatCounter (visitas.json).
 # La página lee ese archivo, así el total se ve aunque un bloqueador de publicidad
-# corte el pedido directo a GoatCounter. Corre una vez por día y también a mano,
-# desde la pestaña Actions.
+# corte el pedido directo a GoatCounter. Corre una vez por día, a la medianoche de
+# Buenos Aires (03:00 UTC; GitHub puede demorar el arranque unos minutos), y también
+# a mano, desde la pestaña Actions.
 name: Actualizar el total de visitas
 
 on:
   schedule:
-    - cron: "17 9 * * *"
+    - cron: "0 3 * * *"
   workflow_dispatch:
 
 permissions:
