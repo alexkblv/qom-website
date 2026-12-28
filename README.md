@@ -43,7 +43,7 @@ clave que une ese texto con sus traducciones.
 ### Traducir al inglés o al qom
 
 1. Abrir el sitio con `?claves` al final de la dirección (por ejemplo
-   `https://vcotik.github.io/qom-webiste/?claves`). Al lado de cada texto aparece su clave.
+   `https://lenguaqom.com.ar/?claves`). Al lado de cada texto aparece su clave.
 2. Buscar esa clave en `textos.js` y completar `en` o `qom`.
 
 Si un texto en qom está vacío (`qom: ""`), la página muestra el español y un aviso amarillo.
