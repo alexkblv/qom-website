@@ -171,7 +171,7 @@ window.TEXTOS = {
     "equipo.colaboradores": { en: "Collaborators", qom: "" },
     "equipo.hablantes": { en: "Speakers and translators", qom: "" },
     "equipo.instituciones": { en: "Institutions", qom: "" },
-    "rol.aleksei": { en: "Corpus digitization and development of the machine translator", qom: "" },
+    "rol.aleksei": { en: "Corpus processing and development of the translation models", qom: "" },
     "rol.macarena": { en: "Evaluation of the machine translator", qom: "" },
     "rol.pablo": { en: "Corpus alignment and development of an audio–text alignment tool", qom: "" },
     "rol.victoria": { en: "Anthropological advice", qom: "" },
